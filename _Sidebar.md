@@ -7,6 +7,6 @@
 * Design
    * [Initial Design](https://github.com/AVanDeBrook/citation-graph/wiki/Initial-Design)
 * Guides
-   * [Git Workflow]()
+   * [Project Workflow with Git](https://github.com/AVanDeBrook/citation-graph/wiki/Project-Workflow-with-Git)
    * [Eclipse Dev Environment]()
    * [TortoiseGit Mergetool]()
