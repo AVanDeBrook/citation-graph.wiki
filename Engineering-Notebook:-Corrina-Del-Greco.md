@@ -6,6 +6,7 @@
    * Created enginerring notebook pages for team members
    * Created sidebar
    * Created and wrote [page](google.com) for initial design ideas, based on meeting notes from 1/28/2020
+   * Transfered over whatever was useful from our [old Wiki](https://github.com/AVanDeBrook/c-dependency-graph/wiki)
 
 ### 1/28/2020
 * Met with team in person to discuss initial design
