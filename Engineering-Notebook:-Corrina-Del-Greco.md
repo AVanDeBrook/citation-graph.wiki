@@ -1,0 +1,30 @@
+# Engineering Notebook: Corrina Del Greco
+
+### 2/1/2020
+* Started GitHub wiki
+   * Created home page
+   * Created enginerring notebook pages for team members
+   * Created sidebar
+   * Created and wrote [page](google.com) for initial design ideas, based on meeting notes from 1/28/2020
+
+### 1/28/2020
+* Met with team in person to discuss initial design
+   * First meeting with new memebr, Sultan
+   * Took rough notes, will later be captured in a [wiki page](google.com)
+
+### 1/27/2020
+* Attempted to meet, rescheduled for 1/28/2020
+
+### 1/26/2020
+* Met with Liu to discuss proposal
+   * Clarified we're not automating using the web: user manaully inputs LaTex paper and manually enters additional info
+
+### 1/25/2020
+* Met with team to discuss project
+   * Determined it would be near impossible to automate retreiving info from the web
+   * Brainstormed other features to add to citation tool
+   * Wrote proposal to email Liu
+
+### 1/21/2020
+* Team met with Liu to discuss project
+   * Liu proposed citation graph tool, a tree graph showing research papers' citations referencing other research papers
