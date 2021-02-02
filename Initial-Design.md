@@ -1,11 +1,10 @@
-## Initial design from notes taken at 1/28/2020 meetings.
-Rough notes only, work in progress.
+## Initial design notes, work in progress
 
 #### High level design:
 * The user inputs their research paper(s). The program requires it to be in LaTex with BibTex.
 * The program uses the BibTex to create a file in a language that Doxygen can handle, like C or Python.
 * Doxygen generates the graph using the C code. Doxygen provides HTML for our GUI.
-* The user can modify and add fields (our own GUI is needed for this). The program will rewrite the files that are used by Doxygen to regenerate the graph.
+* The user can modify and add fields. The program will rewrite the files that are used by Doxygen to regenerate the graph.
 
 #### High level design expanded:
 * The user inputs their research paper(s). The program requires it to be in LaTex with BibTex.
@@ -13,20 +12,24 @@ Rough notes only, work in progress.
    * BibTex resembles a dictionary (ie. author="Corrina"). This is extremely beneficial to us.
    * Doxygen cannot handle BibTex, however, so we convert it to C.
    * The C code won't be functional, it's just a way to speak to Doxgyen in a language it'll understand.
-   * TODO describe structure
+   * TODO describe structure of C file/methods
 * Doxygen generates the graph using the C code. Doxygen provides HTML for our GUI.
    * Graph nodes are paper names. Graph connections are the references to other papers.
-* The user can modify and add fields (our own GUI is needed for this). The program will rewrite the files that are used by Doxygen to regenerate the graph.
+* The user can modify and add fields. The program will rewrite the files that are used by Doxygen to regenerate the graph.
+   * Initially, this can be done by the user editing the files in a text editor. Later, we could create our own GUI with fillable forms.
    * For example, a new page opens for Paper A with a form to change existing fields like author or add new fields like summary.
 
-#### Notes from meeting with Dr. Liu:
+#### Notes from meeting with Dr. Liu 1/28/2021:
 * All.bib header file
 * Common / all.bib, common_def.tex
 * Paper / paper1.tex, paper2.tex
 * Graph / luis2021A.tex, Sam2020.tex, Sam2020.tex
 * Reduce paper1.tex to Sam2020.tex
-* Single function for c file
-* Plain file structure instead of database
+* Single function for C file
+* Plain file structure instead of SQL database
+
+#### Notes from meeting with Dr. Liu 2/2/2021:
+* TODO Corrina will add this soon
 
 #### Future possibility: SQL database
 * Rather than rewriting the files, the original data from the files is stored in the database and further additions/modifications are done with SQL.
