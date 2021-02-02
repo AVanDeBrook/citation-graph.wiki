@@ -5,7 +5,7 @@ Rough notes only, work in progress.
 * The user inputs their research paper(s). The program requires it to be in LaTex with BibTex.
 * The program uses the BibTex to create a file in a language that Doxygen can handle, like C or Python.
 * Doxygen generates the graph using the C code. Doxygen provides HTML for our GUI.
-* The user can modify and add feilds (our own GUI is needed for this). The program will rewrite the files that are used by Doxygen to regenerate the graph.
+* The user can modify and add fields (our own GUI is needed for this). The program will rewrite the files that are used by Doxygen to regenerate the graph.
 
 #### High level design expanded:
 * The user inputs their research paper(s). The program requires it to be in LaTex with BibTex.
