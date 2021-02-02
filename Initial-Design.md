@@ -16,7 +16,7 @@ Rough notes only, work in progress.
    * TODO describe structure
 * Doxygen generates the graph using the C code. Doxygen provides HTML for our GUI.
    * Graph nodes are paper names. Graph connections are the references to other papers.
-* The user can modify and add feilds (our own GUI is needed for this). The program will rewrite the files that are used by Doxygen to regenerate the graph.
+* The user can modify and add fields (our own GUI is needed for this). The program will rewrite the files that are used by Doxygen to regenerate the graph.
    * For example, a new page opens for Paper A with a form to change existing fields like author or add new fields like summary.
 
 #### Notes from meeting with Dr. Liu:
