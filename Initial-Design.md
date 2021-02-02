@@ -22,8 +22,8 @@
 #### Notes from meeting with Dr. Liu 1/28/2021:
 * All.bib header file
 * Common / all.bib, common_def.tex
-* Paper / paper1.tex, paper2.tex
-* Graph / luis2021A.tex, Sam2020.tex, Sam2020.tex
+* Paper / paper1.tex, paper2.tex, ...
+* Graph / luis2021A.tex, Sam2020.tex, Sam2020.tex, ...
 * Reduce paper1.tex to Sam2020.tex
 * Single function for C file
 * Plain file structure instead of SQL database
