@@ -10,7 +10,7 @@ Rough notes only, work in progress.
 #### High level design expanded:
 * The user inputs their research paper(s). The program requires it to be in LaTex with BibTex.
 * The program uses the BibTex to create a file in a language that Doxygen can handle, like C or Python.
-   * BibTex resembles a dictionary (ie. author="Corrina"). This is extremely benefitcial to us.
+   * BibTex resembles a dictionary (ie. author="Corrina"). This is extremely beneficial to us.
    * Doxygen cannot handle BibTex, however, so we convert it to C.
    * The C code won't be functional, it's just a way to speak to Doxgyen in a language it'll understand.
    * TODO describe structure
