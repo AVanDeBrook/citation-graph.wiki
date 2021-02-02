@@ -13,6 +13,7 @@ Rough notes only, work in progress.
    * BibTex resembles a dictionary (ie. author="Corrina"). This is extremely benefitcial to us.
    * Doxygen cannot handle BibTex, however, so we convert it to C.
    * The C code won't be functional, it's just a way to speak to Doxgyen in a language it'll understand.
+   * TODO describe structure
 * Doxygen generates the graph using the C code. Doxygen provides HTML for our GUI.
    * Graph nodes are paper names. Graph connections are the references to other papers.
 * The user can modify and add feilds (our own GUI is needed for this). The program will rewrite the files that are used by Doxygen to regenerate the graph.
