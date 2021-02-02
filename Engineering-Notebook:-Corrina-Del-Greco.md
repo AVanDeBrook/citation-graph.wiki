@@ -1,15 +1,16 @@
 # Engineering Notebook: Corrina Del Greco
 
 ### 2/2/2021
-* Edited readme.md and wiki homepage to include application background
 * Created and wrote [page](https://github.com/AVanDeBrook/citation-graph/wiki/Initial-Design) for initial design ideas, based on meeting notes from 1/28/2020
+* Met with Liu and team, updated page^
+* Edited readme.md and wiki homepage to include application background
 
 ### 2/1/2020
 * Started GitHub wiki
-   * Created home page
    * Created enginerring notebook pages for team members
-   * Created sidebar
    * Transfered over whatever was useful from our [old Wiki](https://github.com/AVanDeBrook/c-dependency-graph/wiki)
+   * Created home page
+   * Created sidebar
 
 ### 1/28/2020
 * Met with team in person to discuss initial design
