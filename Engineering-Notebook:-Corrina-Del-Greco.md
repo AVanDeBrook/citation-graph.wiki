@@ -1,7 +1,7 @@
 # Engineering Notebook: Corrina Del Greco
 
 ### 2/2/2021
-* Created and wrote [page](https://github.com/AVanDeBrook/citation-graph/wiki/Initial-Design) for initial design ideas, based on meeting notes from 1/28/2020
+* Created and wrote [wiki page](https://github.com/AVanDeBrook/citation-graph/wiki/Initial-Design) for initial design ideas, based on meeting notes from 1/28/2020
 * Met with Liu and team, updated page^
 * Edited readme.md and wiki homepage to include application background
 
