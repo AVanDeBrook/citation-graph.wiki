@@ -23,8 +23,8 @@
 * All.bib header file
 * Common / all.bib, common_def.tex
 * Paper / paper1.tex, paper2.tex, ...
-* Graph / luis2021A.tex, Sam2020.tex, Sam2020.tex, ...
-* Reduce paper1.tex to Sam2020.tex
+* Graph / luis2021A.tex, sam2020.tex, tex, ...
+* Reduce paper1.tex to sam2020.tex
 * Single function for C file
 * Plain file structure instead of SQL database
 
