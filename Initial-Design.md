@@ -1,1 +1,43 @@
-Initial design, from notes taken at 1/28/2020 meetings.
+## Initial design from notes taken at 1/28/2020 meetings.
+Rough notes only, work in progress.
+
+#### High level design:
+* The user inputs their research paper(s). The program requires it to be in LaTex with BibTex.
+* The program uses the BibTex to create a file in a language that Doxygen can handle, like C or Python.
+* Doxygen generates the graph using the C code. Doxygen provides HTML for our GUI.
+* The user can modify and add feilds (our own GUI is needed for this). The program will rewrite the files that are used by Doxygen to regenerate the graph.
+
+#### High level design expanded:
+* The user inputs their research paper(s). The program requires it to be in LaTex with BibTex.
+* The program uses the BibTex to create a file in a language that Doxygen can handle, like C or Python.
+   * BibTex resembles a dictionary (ie. author="Corrina"). This is extremely benefitcial to us.
+   * Doxygen cannot handle BibTex, however, so we convert it to C.
+   * The C code won't be functional, it's just a way to speak to Doxgyen in a language it'll understand.
+* Doxygen generates the graph using the C code. Doxygen provides HTML for our GUI.
+   * Graph nodes are paper names. Graph connections are the references to other papers.
+* The user can modify and add feilds (our own GUI is needed for this). The program will rewrite the files that are used by Doxygen to regenerate the graph.
+   * For example, a new page opens for Paper A with a form to change existing fields like author or add new fields like summary.
+
+#### Notes from meeting with Dr. Liu:
+* All.bib header file
+* Common / all.bib, common_def.tex
+* Paper / paper1.tex, paper2.tex
+* Graph / luis2021A.tex, Sam2020.tex, Sam2020.tex
+* Reduce paper1.tex to Sam2020.tex
+* Single function for c file
+* Plain file structure instead of database
+
+#### Future possibility: SQL database
+* Rather than rewriting the files, the original data from the files is stored in the database and further additions/modifications are done with SQL.
+* Attributes directly from paper (BibTex) are inserted into the database, immodifiable (boolean flag ie. Author = Corrina, author_editable = false)
+* The graph is not regenerated because the nodes are only paper names, which do not change.
+* Other information than that^ cannot be displayed using Doxygen HTML because we want to include manually entered data from the database. Requires more GUI work.
+* Click on a node of the graph (paper name) and it opens a sidebar (or other page) to display database information.
+* Manually added information goes into database, IS modifiable, does not need to be added to C code.
+* Faster than plain file structure because no regeneration or rewriting is needed.
+
+#### Other ideas/considerations:
+* Input sanitization on manually entered information
+* Authorization needed for users to modify
+* Noting who contributed what
+* Search bar, SQL query the db for a paper name
