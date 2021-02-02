@@ -1,7 +1,7 @@
 # Engineering Notebook: Luis Mora
 
 ### 1/28/2020
-* Met with team in person to discuss initial design
+* Team met in person to discuss initial design, I joined via zoom
 
 ### 1/27/2020
 * Attempted to meet, rescheduled for 1/28/2020
