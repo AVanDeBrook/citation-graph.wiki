@@ -2,6 +2,7 @@
 
 ### 2/4/2020
  * Formalized a more concrete PBL with the team over zoom. 1 member missing from meeting
+ * Corrina was the one documenting the team's thoughts
 
 ### 2/2/2020
 *  Team met to finalize design talks with Dr. Liu. Started to look for software tools to use in the project. 1 member missing from meeting
