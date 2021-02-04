@@ -1,5 +1,5 @@
 * Documentation
-   * [SRS](https://github.com/AVanDeBrook/citation-graph/wiki/System-Requirements-Specification)
+   * [SRS](https://github.com/AVanDeBrook/citation-graph/wiki/Software-Requirements-Specification)
    * [SDS](https://github.com/AVanDeBrook/citation-graph/wiki/System-Design-Document)
    * Test Plan
 * Engineering Notebooks
