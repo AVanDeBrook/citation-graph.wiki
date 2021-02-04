@@ -1,4 +1,4 @@
-# System Requirements Specification for Citation Graph
+# Software Requirements Specification for Citation Graph
 
 ### Team Members:
 * Aaron Van De Brook
