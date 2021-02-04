@@ -2,7 +2,7 @@
 
 ### 2/3/2021
 * Created the first 12 story cards on the project board for documentation tasks
-* Created template wiki pages for the SRS, SDD, and Test Plan
+* Created template wiki pages for the SRS and SDD.
 
 ### 2/2/2021
 * Created and wrote [wiki page](https://github.com/AVanDeBrook/citation-graph/wiki/Initial-Design) for initial design ideas, based on meeting notes from 1/28/2020
