@@ -29,7 +29,13 @@
 * Plain file structure instead of SQL database
 
 #### Notes from meeting with Dr. Liu 2/2/2021:
-* TODO Corrina will add this soon
+* GUI shows (what is in the reduced/simplified LaTex file)
+   * Title/author/affiliation
+   * Abstract
+   * Index terms
+   * Most import contributions
+   * Citation graph
+* TODO Corrina will finish this soon
 
 #### Future possibility: SQL database
 * Rather than rewriting the files, the original data from the files is stored in the database and further additions/modifications are done with SQL.
