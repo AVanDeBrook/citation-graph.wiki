@@ -1,3 +1,7 @@
+* Documentation
+   * SDS
+   * SRS
+   * Test Plan
 * Engineering Notebooks
    * [Aaron Van De Brook](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Aaron-Van-De-Brook)
    * [Corrina Del Greco](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Corrina-Del-Greco)
