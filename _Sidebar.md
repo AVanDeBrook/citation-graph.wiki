@@ -1,5 +1,5 @@
 * Documentation
-   * SDS
+   * [SDS](https://github.com/AVanDeBrook/citation-graph/wiki/System-Design-Document)
    * SRS
    * Test Plan
 * Engineering Notebooks
