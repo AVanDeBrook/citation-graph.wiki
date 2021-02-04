@@ -1,7 +1,10 @@
 # Engineering Notebook: Luis Mora
 
+### 2/4/2020
+ * Formalized a more concrete PBL with the team over zoom. 1 member missing from meeting
+
 ### 2/2/2020
-*  Team met to finalize design talks with Dr. Liu. Started to look for software tools to use in the project
+*  Team met to finalize design talks with Dr. Liu. Started to look for software tools to use in the project. 1 member missing from meeting
 
 ### 1/28/2020
 * Team met in person to discuss initial design, I joined via zoom
