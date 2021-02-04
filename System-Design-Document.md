@@ -1,18 +1,15 @@
-# System Design Document
-## Citation Graph - CS491 - Spring 2021
+# System Design Document for Citation Graph
 
-### ***Team Members:***
-* **Aaron Van De Brook**
-* **Corrina Del Greco**
-* **Luis Mora**
-* **Samantha Shultz**
-* **Sultan Alteneiji**
+### Team Members:
+* Aaron Van De Brook
+* Corrina Del Greco
+* Luis Mora
+* Samantha Shultz
+* Sultan Alteneiji
 
 | Version/Author      | Date |
 |    :----:   |    :----:   |
 | 1.0      | XX.XX.XXXX      |
-| 2.0      | XX.XX.XXXX      |
-| 3.0      | XX.XX.XXXX      |
 
 ## ***Table of Contents***
 [**1. Introduction**](#1-introduction)
@@ -43,36 +40,31 @@
 
 [**6. System Integrity Controls**](#6-system-integrity-controls)
 
-## ***Overview***
-The System Design Document describes the system requirements, operating environment, system architecture, file design, input formats, output formats, human-machine interfaces, detailed design, processing logic, and external interfaces.
+# System Design Document
+
+_Overview_
+_The System Design Document describes the system requirements, operating environment, system and subsystem architecture, files and database design, input formats, output layouts, human-machine interfaces, detailed design, processing logic, and external interfaces._
 
 ## ***1. Introduction***
-
 ### 1.1 Purpose and Scope
 TODO.
-
 ### 1.2 Project Executive Summary
 TODO.
-
 #### 1.2.1 System Overview
 TODO.
 #### 1.2.2 Design Constraints
 TODO.
 #### 1.2.3 Future Contingencies
 TODO.
-
 ### 1.3 Document Organization
 TODO.
-
 ### 1.4 Project References
 TODO.
-
 ### 1.5 Glossary
   * TODO - TODO.
 
 ## ***2. System Architecture*** 
 TODO.
-
 ### 2.1 System Software Architecture
 TODO.
 ### 2.2 Internal Communications Architecture
@@ -86,10 +78,8 @@ TODO.
 TODO.
 
 ## ***4. Detailed Design***
-
 ### 4.1 Software Detailed Design
 TODO.
-
 ### 4.2 Internal Communications Detailed Design
 TODO.
 
