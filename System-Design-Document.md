@@ -11,7 +11,7 @@
 |    :----:   |    :----:   |
 | 1.0      | XX.XX.XXXX      |
 
-## Table of Contents
+## ***Table of Contents***
 [**1. Introduction**](#1-introduction)
    - [**1.1 Purpose and Scope**](#11-purpose-and-scope)
    - [**1.2 Project Executive Summary**](#12-project-executive-summary)
