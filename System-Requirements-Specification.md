@@ -102,13 +102,33 @@ TODO.
 
 | No.      | DoR1 |
 | ----- | ----------------- |
-| Statement      | The "shall" statement of the requirement       |
-| Source   | Source of the requirement        |
-| Dependency   | List each other requirement on which satisfaction of this requirement depends (may be "None") |
-| Conflicts   | List each other requirements with which this requirement conflicts (may be "None") |
-| Supporting Material   | List any supporting diagrams, lists, memos, etc.    |
-| Evaluation Method   |    How can you tell if the completed system satisfies this requirement?    |
-| Revision History   | Who, when, what        |
+| Statement      | The public shall be able to access the System Requirements Specification on the Citation Graph GitHub wiki.       |
+| Source   | The development team.        |
+| Dependency   | None. |
+| Conflicts   | None. |
+| Supporting Material   | Citation Graph GitHub wiki.    |
+| Evaluation Method   |    Manual evaluation.    |
+| Revision History   | Created version 1.0.         |
+
+| No.      | DoR2 |
+| ----- | ----------------- |
+| Statement      | The public shall be able to access the System Design Document on the Citation Graph GitHub wiki.       |
+| Source   | The development team.        |
+| Dependency   | None. |
+| Conflicts   | None. |
+| Supporting Material   | Citation Graph GitHub wiki.    |
+| Evaluation Method   |    Manual evaluation.    |
+| Revision History   | Created version 1.0.         |
+
+| No.      | DoR3 |
+| ----- | ----------------- |
+| Statement      | The public shall be able to access the Test Plan on the Citation Graph GitHub wiki.       |
+| Source   | The development team.        |
+| Dependency   | None. |
+| Conflicts   | None. |
+| Supporting Material   | Citation Graph GitHub wiki.    |
+| Evaluation Method   |    Manual evaluation.    |
+| Revision History   | Created version 1.0.         |
 
 #### 3.6 Data Requirements
 
