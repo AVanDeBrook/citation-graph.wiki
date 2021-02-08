@@ -35,10 +35,11 @@
 ### Section 1: Introduction
 
 #### System to be Produced
-< (TODO remove) Include one paragraph to identify the product(s) to be produced. Refer the reader to the reference documents for more information. > The product to be produced is a web-based tool with which a user can input research papers, view graphs of the citations, and add necessary info. Refer to the reference documents for more information.
+< TODO REMOVE Include one paragraph to identify the product(s) to be produced. Refer the reader to the reference documents for more information. >
+The product to be produced is a web-based tool with which a user can input research papers, view graphs of the citations, and add necessary info. Refer to the reference documents for more information.
 
 ### Definitions, Acronyms, and Abbreviations
-* < (TODO remove) Include any that are needed to read this document or "none" if document is self-explanatory and no acronyms or abbreviations will be used >
+* < TODO REMOVE Include any that are needed to read this document or "none" if document is self-explanatory and no acronyms or abbreviations will be used >
 * Doxygen - A tool for generating software reference documentation.
 
 ### Section 2: Product Overview
