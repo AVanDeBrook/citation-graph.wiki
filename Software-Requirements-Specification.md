@@ -92,7 +92,7 @@ TODO.
 | --- | --- |
 | Statement | The user shall be able to input a research paper that has associated LaTex and BibTex files. |
 | Source | The customer. |
-| Dependency | None. |
+| Dependency | IR. |
 | Conflicts | None. |
 | Supporting Material | None. |
 | Evaluation Method | TODO. |
@@ -102,7 +102,7 @@ TODO.
 | --- | --- |
 | Statement | The user shall be notified if their research paper failed to be input. |
 | Source | The development team. |
-| Dependency | None. |
+| Dependency | FR, IR. |
 | Conflicts | None. |
 | Supporting Material | None. |
 | Evaluation Method | TODO. |
@@ -132,7 +132,7 @@ TODO.
 | --- | --- |
 | Statement | The software shall display a paper's attributes. |
 | Source | The customer. |
-| Dependency | None. |
+| Dependency | FR. |
 | Conflicts | None. |
 | Supporting Material | None. |
 | Evaluation Method | TODO. |
@@ -142,7 +142,7 @@ TODO.
 | --- | --- |
 | Statement | The user shall be able to add an attribute to a paper's list of attribtues. |
 | Source | The customer. |
-| Dependency | None. |
+| Dependency | FR. |
 | Conflicts | None. |
 | Supporting Material | None. |
 | Evaluation Method | TODO. |
@@ -153,9 +153,9 @@ TODO.
 
 | No. | IR |
 | --- | --- |
-| Statement | The inputed research paper shall be of .tex or .bib format. |
+| Statement | The inputed research paper shall have an extension of .tex or .bib. |
 | Source | The development team. |
-| Dependency | None. |
+| Dependency | FR. |
 | Conflicts | None. |
 | Supporting Material | None. |
 | Evaluation Method | Manual check. |
@@ -302,7 +302,7 @@ TODO.
 
 | No. | DoR |
 | --- | --- |
-| Statement | Version management of the system shall be documented through GitHub. |
+| Statement | Versions of the system shall be documented through GitHub. |
 | Source | The development team. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -328,8 +328,8 @@ TODO.
 
 | No. | RR |
 | --- | --- |
-| Statement | The ___ shall ___. |
-| Source | The development team. |
+| Statement | The software shall rely on Doxygen as a resource. |
+| Source | The customer. |
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
