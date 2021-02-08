@@ -95,7 +95,7 @@ TODO.
 | Dependency | IR. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | The inputted file is stored by the system. |
 | Revision History | Created version 1.0. |
 
 | No. | FR |
@@ -105,7 +105,7 @@ TODO.
 | Dependency | FR, IR. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | The notification appears and states the reason for failure. |
 | Revision History | Created version 1.0. |
 
 | No. | FR |
@@ -115,7 +115,7 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | Multiple papers are inputted and a citaiton graph is shown with nodes representing papers and connections representing references. |
 | Revision History | Created version 1.0. |
 
 | No. | FR |
@@ -125,7 +125,7 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | An attribute with identifier and value is associated with an inputted paper. |
 | Revision History | Created version 1.0. |
 
 | No. | FR |
@@ -135,7 +135,7 @@ TODO.
 | Dependency | FR. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | A webpage displays the attribute list for an inputted paper. |
 | Revision History | Created version 1.0. |
 
 | No. | FR |
@@ -145,7 +145,7 @@ TODO.
 | Dependency | FR. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | An attribute created by the user after the time of inputting the paper is a part of the paper's attribute list. |
 | Revision History | Created version 1.0. |
 
 #### 3.2 Interface Requirements
@@ -158,7 +158,7 @@ TODO.
 | Dependency | FR. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | Manual check. |
+| Evaluation Method | A file with an extension other than .tex or .bib inputted will cause a notification of failure. |
 | Revision History | Created version 1.0. |
 
 | No. | IR |
@@ -168,7 +168,7 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | The new paper name shows on the webpage after update. |
 | Revision History | Created version 1.0. |
 
 | No. | IR |
@@ -178,7 +178,7 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | The new graph connection shows on the webpage after update. |
 | Revision History | Created version 1.0. |
 
 | No. | IR |
@@ -188,7 +188,7 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | The new attribute(s) show on the webpage after update. |
 | Revision History | Created version 1.0. |
 
 | No. | IR |
@@ -198,7 +198,7 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | An attempt to add an attribute with a special symbol fails. |
 | Revision History | Created version 1.0. |
 
 | No. | IR |
@@ -307,7 +307,7 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | Manually check. |
 | Revision History | Created version 1.0. |
 
 #### 3.6 Data Requirements
