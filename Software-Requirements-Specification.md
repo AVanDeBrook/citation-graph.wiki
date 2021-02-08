@@ -9,7 +9,7 @@
 
 | Version/Author      | Date |
 |    :----:   |    :----:   |
-| 1.0      | XX.XX.XXXX      |
+| 1.0      | 2.8.2021      |
 
 ## Table of Contents
 * [**Introduction**](#section-1-introduction)
@@ -33,16 +33,22 @@
 * [**Supporting Material**](#section-4-supporting-material)
 
 ### Section 1: Introduction
+
 #### System to be Produced
-TODO.
+<Include one paragraph to identify the product(s) to be produced. Refer the reader to the reference documents for more information.> The product to be produced is a web-based tool which a user can input research papers, view graphs of the citations, and add necessary info. Refer to the reference documents for more information.
+
 ### Definitions, Acronyms, and Abbreviations
-  * TODO - TODO.
+  * <Include any that are needed to read this document or "none" if document is self-explanatory and no acronyms or abbreviations will be used>
+  * Doxygen - A tool for generating software reference documentation.
 
 ### Section 2: Product Overview
+
 #### Assumptions
   * TODO.
+
 #### Stakeholders
 TODO.
+
 #### Use Case Diagram
 TODO.
 #### Use Case Descriptions
