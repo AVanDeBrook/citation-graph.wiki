@@ -61,143 +61,306 @@ TODO.
 
 ### Section 3: Specific Requirements
 
+< TODO REMOVE copy requirement template from here >
+
+| No. | XXX |
+| --- | --- |
+| Statement | The "shall" statement of the requirement |
+| Source | Source of the requirement |
+| Dependency | List each other requirement on which satisfaction of this requirement depends (may be "None") |
+| Conflicts | List each other requirements with which this requirement conflicts (may be "None") |
+| Supporting Material | List any supporting diagrams, lists, memos, etc. |
+| Evaluation Method | How can you tell if the completed system satisfies this requirement? |
+| Revision History | Who, when, what |
+
+< TODO REMOVE copy requirement template from here >
+
+| No. | XXX |
+| --- | --- |
+| Statement | The ___ shall ___. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
 #### 3.1 Functional Requirements
 < TODO REMOVE Describe the fundamental actions that the system must perform. Functional requirements can be partitioned into subfunctions or subprocesses. Note: the System design partition does not have to correspond with the functional requirements partition. Functional requirements include: validity checks on the inputs, exact sequence of operations, responses to abnormal situations, relationship of outputs to inputs, input/output sequences, formulas for input to output conversion, etc. >
 
-| No.      | FR1 |
-| ----- | ----------------- |
-| Statement      | The "shall" statement of the requirement       |
-| Source   | Source of the requirement        |
-| Dependency   | List each other requirement on which satisfaction of this requirement depends (may be "None") |
-| Conflicts   | List each other requirements with which this requirement conflicts (may be "None") |
-| Supporting Material   | List any supporting diagrams, lists, memos, etc.    |
-| Evaluation Method   |    How can you tell if the completed system satisfies this requirement?    |
-| Revision History   | Who, when, what        |
+| No. | FR |
+| --- | --- |
+| Statement | The user shall be able to input a research paper that has associated LaTex and BibTex files. |
+| Source | The customer. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | FR |
+| --- | --- |
+| Statement | The user shall be notified if their research paper failed to be input. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | FR |
+| --- | --- |
+| Statement | The software shall display a citation graph. |
+| Source | The customer. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | FR |
+| --- | --- |
+| Statement | A paper's attribute shall consist of a identifier and a value (ie. author, "Corrina"). |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | FR |
+| --- | --- |
+| Statement | The software shall display a paper's attributes. |
+| Source | The customer. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | FR |
+| --- | --- |
+| Statement | The user shall be able to add an attribute to a paper's list of attribtues. |
+| Source | The customer. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
 
 #### 3.2 Interface Requirements
-< TODO REMOVE Describe the interactions of the system with other entities. Interface requirements include a precise description of the protocol for each interface: what data items are inputowhat data items are output
-owhat is the data type, the format, and the possible range of values for each data item? (i.e. what is the "domain" of this data item?) how accurate must each data item be? how often will each data item be received or sent? timing issues (synchronous/asynchronous)> how many will be received or sent in a particular time period? how accurate must the data be? >
+< TODO REMOVE Describe the interactions of the system with other entities. Interface requirements include a precise description of the protocol for each interface: what data items are input, what data items are output, what is the data type, the format, and the possible range of values for each data item? (i.e. what is the "domain" of this data item?) how accurate must each data item be? how often will each data item be received or sent? timing issues (synchronous/asynchronous), how many will be received or sent in a particular time period? how accurate must the data be? >
 
-| No.      | IR1 |
-| ----- | ----------------- |
-| Statement      | The "shall" statement of the requirement       |
-| Source   | Source of the requirement        |
-| Dependency   | List each other requirement on which satisfaction of this requirement depends (may be "None") |
-| Conflicts   | List each other requirements with which this requirement conflicts (may be "None") |
-| Supporting Material   | List any supporting diagrams, lists, memos, etc.    |
-| Evaluation Method   |    How can you tell if the completed system satisfies this requirement?    |
-| Revision History   | Who, when, what        |
+| No. | IR |
+| --- | --- |
+| Statement | The inputed research paper shall be of .tex or .bib format. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | Manual check. |
+| Revision History | Created version 1.0. |
+
+| No. | IR |
+| --- | --- |
+| Statement | The outputted citation graph shall regenerate upon update to the paper names. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | IR |
+| --- | --- |
+| Statement | The outputted citation graph shall regenerate upon update to the reference connections. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | IR |
+| --- | --- |
+| Statement | The outputted paper attribute list shall regenerate upon update. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | IR |
+| --- | --- |
+| Statement | Paper attributes shall not contain special symbols. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | IR |
+| --- | --- |
+| Statement | TODO The inputted (paper attribute) shall be (type). Ex: The inputted paper attribute author should be a String of less than 50 characters. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
 
 #### 3.3 Physical Environment Requirements
 < TODO REMOVE Describe the environment in which the system must operate. Physical environment requirements include: type of equipment/environment on which the system must run, location of the equipment, environmental considerations: temperature, humidity >
 
-| No.      | PER1 |
-| ----- | ----------------- |
-| Statement      | The "shall" statement of the requirement       |
-| Source   | Source of the requirement        |
-| Dependency   | List each other requirement on which satisfaction of this requirement depends (may be "None") |
-| Conflicts   | List each other requirements with which this requirement conflicts (may be "None") |
-| Supporting Material   | List any supporting diagrams, lists, memos, etc.    |
-| Evaluation Method   |    How can you tell if the completed system satisfies this requirement?    |
-| Revision History   | Who, when, what        |
+| No. | PER |
+| --- | --- |
+| Statement | The software shall be accessible through a web browser. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | Manual check. |
+| Revision History | Created version 1.0. |
+
+| No. | PER |
+| --- | --- |
+| Statement | The software shall not depend on which operating system is used. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | Manual check. |
+| Revision History | Created version 1.0. |
 
 #### 3.4 User and Human Factors Requirements
 < TODO REMOVE Describe the users and their constraints: What different types of users must the system support? What is the skill level of each type of user? What type of training and documentation must be provided for each user? Do any users require special accommodations (large font size, ...) Must the system detect and prevent misuse? If so, what types of potential misuse must the system detect and prevent? >
 
-| No.      | UHR1 |
-| ----- | ----------------- |
-| Statement      | The "shall" statement of the requirement       |
-| Source   | Source of the requirement        |
-| Dependency   | List each other requirement on which satisfaction of this requirement depends (may be "None") |
-| Conflicts   | List each other requirements with which this requirement conflicts (may be "None") |
-| Supporting Material   | List any supporting diagrams, lists, memos, etc.    |
-| Evaluation Method   |    How can you tell if the completed system satisfies this requirement?    |
-| Revision History   | Who, when, what        |
+| No. | UHR |
+| --- | --- |
+| Statement | The ___ shall ___. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
 
 #### 3.5 Documentation Requirements
 < TODO REMOVE Describe what documentation is required: on-line, printed, or both? what is the assumed skill level of the audience of each component of documentation? >
 
-| No.      | DoR1 |
-| ----- | ----------------- |
-| Statement      | The public shall be able to access the System Requirements Specification on the Citation Graph GitHub wiki.       |
-| Source   | The development team.        |
-| Dependency   | None. |
-| Conflicts   | None. |
-| Supporting Material   | Citation Graph GitHub wiki.    |
-| Evaluation Method   |    Manual check.    |
-| Revision History   | Created version 1.0.         |
+| No. | DoR |
+| --- | --- |
+| Statement | The public shall be able to access the System Requirements Specification on the Citation Graph GitHub wiki. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | Manually check. |
+| Revision History | Created version 1.0. |
 
-| No.      | DoR2 |
-| ----- | ----------------- |
-| Statement      | The public shall be able to access the System Design Document on the Citation Graph GitHub wiki.       |
-| Source   | The development team.        |
-| Dependency   | None. |
-| Conflicts   | None. |
-| Supporting Material   | Citation Graph GitHub wiki.    |
-| Evaluation Method   |    Manual check.    |
-| Revision History   | Created version 1.0.         |
+| No. | DoR |
+| --- | --- |
+| Statement | The public shall be able to access the System Design Document on the Citation Graph GitHub wiki. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | Manually check. |
+| Revision History | Created version 1.0. |
 
-| No.      | DoR3 |
-| ----- | ----------------- |
-| Statement      | The public shall be able to access the Test Plan on the Citation Graph GitHub wiki.       |
-| Source   | The development team.        |
-| Dependency   | None. |
-| Conflicts   | None. |
-| Supporting Material   | Citation Graph GitHub wiki.    |
-| Evaluation Method   |    Manual check.    |
-| Revision History   | Created version 1.0.         |
+| No. | DoR |
+| --- | --- |
+| Statement | The public shall be able to access the Test Plan on the Citation Graph GitHub wiki. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | Manually check. |
+| Revision History | Created version 1.0. |
+
+| No. | DoR |
+| --- | --- |
+| Statement | Each class of the software code shall have a JavaDoc header. TODO JavaDoc? Yes/no? |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | Manually check. |
+| Revision History | Created version 1.0. |
+
+| No. | DoR |
+| --- | --- |
+| Statement | Each method of the software code shall have a JavaDoc. TODO JavaDoc? Yes/no? |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | Manually check. |
+| Revision History | Created version 1.0. |
+
+| No. | DoR |
+| --- | --- |
+| Statement | Version management of the system shall be documented through GitHub. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
 
 #### 3.6 Data Requirements
 < TODO REMOVE Describe any data calculations: what formula will be used? to what degree of precision must the calculations be made? Describe any retained data requirements: exactly what must be retained? >
 
-| No.      | DR1 |
-| ----- | ----------------- |
-| Statement      | The "shall" statement of the requirement       |
-| Source   | Source of the requirement        |
-| Dependency   | List each other requirement on which satisfaction of this requirement depends (may be "None") |
-| Conflicts   | List each other requirements with which this requirement conflicts (may be "None") |
-| Supporting Material   | List any supporting diagrams, lists, memos, etc.    |
-| Evaluation Method   |    How can you tell if the completed system satisfies this requirement?    |
-| Revision History   | Who, when, what        |
+| No. | DR |
+| --- | --- |
+| Statement | The ___ shall ___. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
 
 #### 3.7 Resource Requirements
 < TODO REMOVE Describe the system resources: skilled personnel required to build, use, and maintain the system? physical space, power, heating, air conditioning, schedule? funding? hardware/software/tools? >
 
-| No.      | RR1 |
-| ----- | ----------------- |
-| Statement      | The "shall" statement of the requirement       |
-| Source   | Source of the requirement        |
-| Dependency   | List each other requirement on which satisfaction of this requirement depends (may be "None") |
-| Conflicts   | List each other requirements with which this requirement conflicts (may be "None") |
-| Supporting Material   | List any supporting diagrams, lists, memos, etc.    |
-| Evaluation Method   |    How can you tell if the completed system satisfies this requirement?    |
-| Revision History   | Who, when, what        |
+| No. | RR |
+| --- | --- |
+| Statement | The ___ shall ___. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
 
 #### 3.8 Security Requirements
 < TODO REMOVE Describe any security requirements: must access to the system or information be controlled? must one user's data be isolated from others? how will user programs be isolated from other programs and from the operating system? how often will the system be backed up? must the backup copies be stored at a different location? should precautions be taken against fire, water damage, theft, ...? what are the recovery requirements? >
 
-| No.      | SR1 |
-| ----- | ----------------- |
-| Statement      | The "shall" statement of the requirement       |
-| Source   | Source of the requirement        |
-| Dependency   | List each other requirement on which satisfaction of this requirement depends (may be "None") |
-| Conflicts   | List each other requirements with which this requirement conflicts (may be "None") |
-| Supporting Material   | List any supporting diagrams, lists, memos, etc.    |
-| Evaluation Method   |    How can you tell if the completed system satisfies this requirement?    |
-| Revision History   | Who, when, what        |
+| No. | SR |
+| --- | --- |
+| Statement | The ___ shall ___. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
 
 #### 3.9 Quality Assurance Requirements
 < TODO REMOVE Describe quality attributes: What are the requirements for reliability, availability, maintainability, security, portability ...? How must these quality attributes be demonstrated? Must the system detect and isolate faults? If so, what types of faults? Is there a prescribed mean time between failures? Is there a prescribed time the system must be available? Is there a maximum time allowed for restarting the system after a failure? What are the requirements for resource usage and response times?>
 
-| No.      | QA1 |
-| ----- | ----------------- |
-| Statement      | The "shall" statement of the requirement       |
-| Source   | Source of the requirement        |
-| Dependency   | List each other requirement on which satisfaction of this requirement depends (may be "None") |
-| Conflicts   | List each other requirements with which this requirement conflicts (may be "None") |
-| Supporting Material   | List any supporting diagrams, lists, memos, etc.    |
-| Evaluation Method   |    How can you tell if the completed system satisfies this requirement?    |
-| Revision History   | Who, when, what        |
+| No. | QA |
+| --- | --- |
+| Statement | The ___ shall ___. |
+| Source | The development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
 
 ### Section 4: Supporting Material
 * < TODO REMOVE Here is where you put all your analysis work from which you derived the above requirements. It may include UML or other diagrams, notes, memos, etc.)
