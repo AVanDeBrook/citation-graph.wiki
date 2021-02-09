@@ -35,23 +35,18 @@
 ### Section 1: Introduction
 
 #### System to be Produced
-< TODO REMOVE Include one paragraph to identify the product(s) to be produced. Refer the reader to the reference documents for more information. >
-The product to be produced is a web-based tool with which a user can input research papers, view graphs of the citations, and add necessary info. Refer to the reference documents for more information.
+The product to be produced is a web-based tool with which a user can input research papers, view graphs of the citations, and add necessary info. 
 
 ### Definitions, Acronyms, and Abbreviations
-* < TODO REMOVE Include any that are needed to read this document or "none" if document is self-explanatory and no acronyms or abbreviations will be used >
 * Doxygen - A tool for generating software reference documentation.
 
 ### Section 2: Product Overview
 
 #### Assumptions
-* < TODO REMOVE List all the assumptions the developers are making. For example: assumptions about other systems this product will interface with; assumptions about the technological environment in which the product will operate (how much memory, what type of processor, ...); assumptions about availability and capability of COTS, GOTS, or other re-used products >
 * It is assumed that Doxygen is available.
 
 #### Stakeholders
-< TODO REMOVE A stakeholder is anyone who has an interest in the system to be developed. For example, the customer, the various classes of users, applicable regulatory agencies, ... List each category of stakeholder and give a phrase or a sentence to describe their interest or concerns >
-* Customer, Jianhua Liu: The interests of the customer include TODO. The concerns of the customer include TODO.
-* General user: The interests of the general user include TODO. The concerns of the general user include TODO.
+* Customer, Jianhua Liu: The interests of the customer is to use the product in his research efforts to fill in gaps of similar existing software. 
 
 #### Use Case Diagram
 TODO.
