@@ -1,5 +1,14 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 2/9/2021
+* Met with team to finish SRS.
+
+### 2/8/2021
+* Worked on SRS.
+   * Modified SRS template on wiki to include Akbas' instructions on how to fill sections.
+   * Added 21 requirements to the SRS.
+   * Started a few sections.
+
 ### 2/3/2021
 * Created the first 12 story cards on the project board for documentation tasks
 * Created template wiki pages for the SRS and SDD.
