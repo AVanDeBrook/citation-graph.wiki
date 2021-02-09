@@ -1,21 +1,18 @@
 # Engineering Notebook: Samantha Shultz
 
-### 1/28/2021
+### 1/21-28/2021
 * Met with team in person to discuss initial design
-
-### 1/27/2021
-* Attempted to meet, rescheduled for 1/28/2020
-
-### 1/26/2021
-* Met with Liu to discuss ideas
-
-### 1/25/2021
-* Met with team to write project ideas
-
-### 1/21/2021
-* Team met with Liu, Liu proposed project idea
+* Figured out our initial designs and goals
+  * The product to be produced is a web-based tool with which a user can input research papers, view graphs of the citations, and add necessary info
+  * Some issues deciding whether or not we will use a database
+  * Deciding whether to put GUI work in more towards the end of the project
 
 ### 2/9/2021
-* Team met to work on SRS document, and made future plans to start assigning tasks
+* Team met to work on SRS document
+  * Made future plans to start assigning tasks
 * Met with Liu to talk about any concerns he has with the project
-* Plan to meet again before Thursday to finish the SRS because it is due on Thursday
+  * Making sure we are all on page for what the end product will look like, and we are
+* Plan to meet again before Thursday to finish the SRS 
+  * SRS due date is Thursday the 11th
+
+### 2/11/2021
