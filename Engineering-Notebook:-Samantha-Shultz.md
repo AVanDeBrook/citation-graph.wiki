@@ -16,3 +16,8 @@
   * SRS due date is Thursday the 11th
 
 ### 2/11/2021
+* Worked on finishing the SRS 
+  * Worked on requirements together and talked about UML diagram
+  * Completed the document 
+* I assigned some tasks to group members on the scrum board
+  * We need to further discuss more of the tasks and need to assign them all to members
