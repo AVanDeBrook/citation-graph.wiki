@@ -6,9 +6,15 @@
 * Know more about Doxygen.
 ### 2/2/2021 
 * Met with professor Liu and the team. 
+  * Got more details about the project.
 * Joined Github. 
   * Looked at the previous notes to know about what we are working on.
+  * Created Engineering Notebook.
+### 2/9/2021
+* Met with the team to work on the SRS
+  *  Added more info on the SRS
+* prepare to meet next time and finish the documents left. 
 ### 2/11/2021
-* 
+*
 *
 *
