@@ -3,7 +3,7 @@
    * [SDS](https://github.com/AVanDeBrook/citation-graph/wiki/System-Design-Document)
    * Test Plan
 * Engineering Notebooks
-   * [Aaron Van De Brooke](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Aaron-Van-De-Brook)
+   * [Aaron Van De Brook](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Aaron-Van-De-Brook)
    * [Corrina Del Greco](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Corrina-Del-Greco)
    * [Luis Mora](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Luis-Mora)
    * [Samantha Shultz](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Samantha-Shultz)
