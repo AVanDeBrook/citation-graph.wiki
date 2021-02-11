@@ -17,9 +17,9 @@
 This document is a test plan for <Project Name> System Testing, produced by the System Testing team.  It describes the testing strategy and approach to testing the team will use to verify that the application meets the established requirements of the business prior to release.
 #### 1.2 Objectives
 
-** Meets the requirements, specifications and the Business rules.
-** Supports the intended business functions and achieves the required standards.
-** Satisfies the Entrance Criteria for User Acceptance Testing.
+* Meets the requirements, specifications and the Business rules.
+* Supports the intended business functions and achieves the required standards.
+* Satisfies the Entrance Criteria for User Acceptance Testing.
 
 ### 2. Functional Scope
 The Modules in the scope of testing for the  <Project Name> System Testing are mentioned in the document attached in the following path :
@@ -37,9 +37,9 @@ User interface attributes, cosmetic presentation and content will be tested for 
 
 ##### 3.3.2 Functional Testing
 The objective of this test is to ensure that each element of the component meets the functional requirements of the business as outlined in the:
-** Business / Functional Requirements
-** Business rules or conditions
-** Other functional documents produced during the course of the project i.e. resolution to issues/change requests/feedback
+* Business / Functional Requirements
+* Business rules or conditions
+* Other functional documents produced during the course of the project i.e. resolution to issues/change requests/feedback
 
 ### 4. Execution Plan 
 The execution plan will detail the test cases to be executed. The Execution plan will be put together to ensure that all the requirements are covered. The execution plan will be designed to accommodate some changes if necessary, if testing is incomplete on any day. All the test cases of the projects under test in this release are arranged in a logical order depending upon their inter dependency. 
