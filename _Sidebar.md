@@ -6,7 +6,7 @@
    * [Aaron Van De Brook](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Aaron-Van-De-Brook)
    * [Corrina Del Greco](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Corrina-Del-Greco)
    * [Luis Mora](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Luis-Mora)
-   * [Samantha Shutlz](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Samantha-Shultz)
+   * [Samantha Shultz](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Samantha-Shultz)
    * [Sultan Alteneiji](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Sultan-Alteneiji)
 * Design
    * [Initial Design](https://github.com/AVanDeBrook/citation-graph/wiki/Initial-Design)
