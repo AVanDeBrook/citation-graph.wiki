@@ -1,7 +1,7 @@
 * Documentation
    * [SRS](https://github.com/AVanDeBrook/citation-graph/wiki/Software-Requirements-Specification)
    * [SDS](https://github.com/AVanDeBrook/citation-graph/wiki/System-Design-Document)
-   * Test Plan
+   * [Test Plan](https://github.com/AVanDeBrook/citation-graph/wiki/Test-Plan)
 * Engineering Notebooks
    * [Aaron Van De Brook](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Aaron-Van-De-Brook)
    * [Corrina Del Greco](https://github.com/AVanDeBrook/citation-graph/wiki/Engineering-Notebook:-Corrina-Del-Greco)
