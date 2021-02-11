@@ -7,11 +7,11 @@ However, the current produces lack an important function: adding necessary info 
 
 ## Team Roles
 * **Professor:** [Dr. Jianhua Liu](https://github.com/eraus)
-* **TA:** David Jefts
+* **Product Owner:** [David Jefts](https://github.com/jeftsd)
 * **Scrum Master:** [Corrina Del Greco](https://github.com/corrinadelgreco)
 * **Team Members:**
   * [Aaron Van De Brook](https://github.com/AVanDeBrook)
   * [Corrina Del Greco](https://github.com/corrinadelgreco)
   * [Luis Mora](https://github.com/spoofaloof)
   * [Samantha Shultz](https://github.com/samanthacombs)
-  * Sultan Alteneiji
+  * [Sultan Alteneiji](https://github.com/Sultan63)
