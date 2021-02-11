@@ -185,16 +185,6 @@ TODO.
 | Evaluation Method | An attempt to add an attribute with a special symbol fails, resulting in some kind of notification to the user. |
 | Revision History | Created version 1.0. |
 
-| No. | IR7 |
-| --- | --- |
-| Statement | TODO The inputted (paper attribute) shall be (type). Ex: The inputted paper attribute author should be a String of less than 50 characters. |
-| Source | The development team. |
-| Dependency | None. |
-| Conflicts | None. |
-| Supporting Material | None. |
-| Evaluation Method | TODO. |
-| Revision History | Created version 1.0. |
-
 #### 3.3 Physical Environment Requirements
 
 | No. | PER1 |
@@ -226,7 +216,7 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | Attempt bad inputs. |
 | Revision History | Created version 1.0. |
 
 #### 3.5 Documentation Requirements
@@ -241,7 +231,7 @@ TODO.
 | Evaluation Method | Manually check. |
 | Revision History | Created version 1.0. |
 
-| No. | DoR |
+| No. | DoR1 |
 | --- | --- |
 | Statement | The public shall be able to access the System Design Document on the Citation Graph GitHub wiki. |
 | Source | The development team. |
@@ -251,7 +241,7 @@ TODO.
 | Evaluation Method | Manually check. |
 | Revision History | Created version 1.0. |
 
-| No. | DoR |
+| No. | DoR2 |
 | --- | --- |
 | Statement | The public shall be able to access the Test Plan on the Citation Graph GitHub wiki. |
 | Source | The development team. |
@@ -261,27 +251,7 @@ TODO.
 | Evaluation Method | Manually check. |
 | Revision History | Created version 1.0. |
 
-| No. | DoR |
-| --- | --- |
-| Statement | Each class of the software code shall have a JavaDoc header. TODO JavaDoc? Yes/no? |
-| Source | The development team. |
-| Dependency | None. |
-| Conflicts | None. |
-| Supporting Material | None. |
-| Evaluation Method | Manually check. |
-| Revision History | Created version 1.0. |
-
-| No. | DoR |
-| --- | --- |
-| Statement | Each method of the software code shall have a JavaDoc. TODO JavaDoc? Yes/no? |
-| Source | The development team. |
-| Dependency | None. |
-| Conflicts | None. |
-| Supporting Material | None. |
-| Evaluation Method | Manually check. |
-| Revision History | Created version 1.0. |
-
-| No. | DoR |
+| No. | DoR3 |
 | --- | --- |
 | Statement | Versions of the system shall be documented through GitHub. |
 | Source | The development team. |
@@ -295,12 +265,12 @@ TODO.
 
 | No. | DR1 |
 | --- | --- |
-| Statement | The system shall maintain a all.bib header file. |
+| Statement | The system shall maintain an all.bib header file. |
 | Source | The customer. |
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | Manually check. |
 | Revision History | Created version 1.0. |
 
 | No. | DR2 |
@@ -310,7 +280,7 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | Manually check. |
 | Revision History | Created version 1.0. |
 
 | No. | DR3 |
@@ -320,7 +290,7 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | Manually check. |
 | Revision History | Created version 1.0. |
 
 | No. | DR4 |
@@ -330,7 +300,7 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | Doxygen is successfully run on the C file to generate the graphs. |
 | Revision History | Created version 1.0. |
 
 #### 3.7 Resource Requirements
@@ -342,13 +312,12 @@ TODO.
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | TODO. |
+| Evaluation Method | None. |
 | Revision History | Created version 1.0. |
 
 #### 3.8 Security Requirements
-< TODO REMOVE Describe any security requirements: must access to the system or information be controlled? must one user's data be isolated from others? how will user programs be isolated from other programs and from the operating system? how often will the system be backed up? must the backup copies be stored at a different location? should precautions be taken against fire, water damage, theft, ...? what are the recovery requirements? >
 
-| No. | SR |
+| No. | SR1 |
 | --- | --- |
 | Statement | The ___ shall ___. |
 | Source | The development team. |
@@ -359,7 +328,6 @@ TODO.
 | Revision History | Created version 1.0. |
 
 #### 3.9 Quality Assurance Requirements
-< TODO REMOVE Describe quality attributes: What are the requirements for reliability, availability, maintainability, security, portability ...? How must these quality attributes be demonstrated? Must the system detect and isolate faults? If so, what types of faults? Is there a prescribed mean time between failures? Is there a prescribed time the system must be available? Is there a maximum time allowed for restarting the system after a failure? What are the requirements for resource usage and response times?>
 
 | No. | QA |
 | --- | --- |
@@ -372,5 +340,4 @@ TODO.
 | Revision History | Created version 1.0. |
 
 ### Section 4: Supporting Material
-* < TODO REMOVE Here is where you put all your analysis work from which you derived the above requirements. It may include UML or other diagrams, notes, memos, etc.)
-* TODO.
+* 
