@@ -49,7 +49,7 @@ Assume all the necessary software and dependencies are available (either for ins
 
 #### Stakeholders
 * Customer: Jianhua Liu
-  * The customer's interest is to fill in gaps left my other products that provide a similar service to ours to help bolster research efforts.
+  * The customer's interest is to help bolster research efforts by filling in gaps left by other products that provide a similar service to ours.
 * Product Owner: David Jefts
 
 #### Use Case Diagram
