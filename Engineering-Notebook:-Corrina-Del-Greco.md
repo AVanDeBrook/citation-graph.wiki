@@ -1,7 +1,10 @@
 # Engineering Notebook: Corrina Del Greco
 
-### 2/9/2021
+### 2/11/2021
 * Met with team to finish SRS.
+
+### 2/9/2021
+* Met with team to work on SRS.
 
 ### 2/8/2021
 * Worked on SRS.
