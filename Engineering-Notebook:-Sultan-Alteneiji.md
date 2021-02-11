@@ -13,8 +13,10 @@
 ### 2/9/2021
 * Met with the team to work on the SRS
   *  Added more info on the SRS
-* prepare to meet next time and finish the documents left. 
+* prepare to meet next time and finish the documents left.
+  * SRS should be done at the next meeting.
 ### 2/11/2021
-*
+* Worked on the SRS
+  * Should be done today.
 *
 *
