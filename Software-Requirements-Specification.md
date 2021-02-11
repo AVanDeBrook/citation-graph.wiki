@@ -38,6 +38,7 @@
 The product to be produced is a web-based tool with which a user can input research papers, view graphs of the citations, and add necessary info. 
 
 ### Definitions, Acronyms, and Abbreviations
+* Attribute - A piece of metadata about a research paper.
 * BibTeX - A bibliography system/format meant to be used as an extension to LaTeX
 * Doxygen - A tool for generating software reference documentation
 * LaTeX - A typesetting system/format for writing papers and documentation
@@ -78,7 +79,7 @@ TODO.
 | --- | --- |
 | Statement | The user shall be able to input a research paper in the LaTeX typesetting format. It may also use BibTeX for bibliographies, citations, and references. |
 | Source | The customer. |
-| Dependency | IR. |
+| Dependency | IR1. |
 | Conflicts | None. |
 | Supporting Material | None. |
 | Evaluation Method | The inputted file is stored by the system. |
@@ -88,7 +89,7 @@ TODO.
 | --- | --- |
 | Statement | The user shall be notified if their research paper failed to be input. |
 | Source | The development team. |
-| Dependency | FR, IR. |
+| Dependency | FR1, IR1. |
 | Conflicts | None. |
 | Supporting Material | None. |
 | Evaluation Method | A paper in an invalid format (e.g. docx, pdf, etc.) will be input and the program will inform/notify the user of its failure to analyze the document. |
@@ -104,7 +105,6 @@ TODO.
 | Evaluation Method | Multiple papers are inputted and a graph is shown with nodes representing papers and connections representing references. |
 | Revision History | Created version 1.0. |
 
-TODO: Check this req
 | No. | FR4 |
 | --- | --- |
 | Statement | A paper's attribute shall consist of an identifier and a value (i.e. author, "Corrina"). |
