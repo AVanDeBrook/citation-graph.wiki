@@ -10,7 +10,7 @@ However, the current produces lack an important function: adding necessary info 
 * **Product Owner:** [David Jefts](https://github.com/jeftsd)
 * **Scrum Master:** [Corrina Del Greco](https://github.com/corrinadelgreco)
 * **Team Members:**
-  * [Aaron Van De Brooke](https://github.com/AVanDeBrook)
+  * [Aaron Van De Brook](https://github.com/AVanDeBrook)
   * [Corrina Del Greco](https://github.com/corrinadelgreco)
   * [Luis Mora](https://github.com/spoofaloof)
   * [Samantha Shultz](https://github.com/samanthacombs)
