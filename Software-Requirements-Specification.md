@@ -61,18 +61,6 @@ TODO.
 
 ### Section 3: Specific Requirements
 
-< TODO REMOVE copy requirement template from here >
-
-| No. | XXX |
-| --- | --- |
-| Statement | The ___ shall ___. |
-| Source | The development team. |
-| Dependency | None. |
-| Conflicts | None. |
-| Supporting Material | None. |
-| Evaluation Method | TODO. |
-| Revision History | Created version 1.0. |
-
 #### 3.1 Functional Requirements
 
 | No. | FR1 |
@@ -208,7 +196,6 @@ TODO.
 | Revision History | Created version 1.0. |
 
 #### 3.3 Physical Environment Requirements
-< TODO REMOVE Describe the environment in which the system must operate. Physical environment requirements include: type of equipment/environment on which the system must run, location of the equipment, environmental considerations: temperature, humidity >
 
 | No. | PER1 |
 | --- | --- |
@@ -231,11 +218,10 @@ TODO.
 | Revision History | Created version 1.0. |
 
 #### 3.4 User and Human Factors Requirements
-< TODO REMOVE Describe the users and their constraints: What different types of users must the system support? What is the skill level of each type of user? What type of training and documentation must be provided for each user? Do any users require special accommodations (large font size, ...) Must the system detect and prevent misuse? If so, what types of potential misuse must the system detect and prevent? >
 
-| No. | UHR |
+| No. | UHR1 |
 | --- | --- |
-| Statement | The ___ shall ___. |
+| Statement | The system shall sanitize all user inputs. |
 | Source | The development team. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -244,7 +230,6 @@ TODO.
 | Revision History | Created version 1.0. |
 
 #### 3.5 Documentation Requirements
-< TODO REMOVE Describe what documentation is required: on-line, printed, or both? what is the assumed skill level of the audience of each component of documentation? >
 
 | No. | DoR |
 | --- | --- |
@@ -307,12 +292,41 @@ TODO.
 | Revision History | Created version 1.0. |
 
 #### 3.6 Data Requirements
-< TODO REMOVE Describe any data calculations: what formula will be used? to what degree of precision must the calculations be made? Describe any retained data requirements: exactly what must be retained? >
 
-| No. | DR |
+| No. | DR1 |
 | --- | --- |
-| Statement | The ___ shall ___. |
-| Source | The development team. |
+| Statement | The system shall maintain a all.bib header file. |
+| Source | The customer. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | DR2 |
+| --- | --- |
+| Statement | The system shall store the inputted LaTex papers in a folder called "Paper". |
+| Source | The customer. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | DR3 |
+| --- | --- |
+| Statement | The system shall store the reduced LaTex papers in a folder called "Graph". |
+| Source | The customer. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | TODO. |
+| Revision History | Created version 1.0. |
+
+| No. | DR4 |
+| --- | --- |
+| Statement | The system shall create a C file from the LaTex files for Doxygen to interpret. |
+| Source | The customer. |
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
@@ -320,9 +334,8 @@ TODO.
 | Revision History | Created version 1.0. |
 
 #### 3.7 Resource Requirements
-< TODO REMOVE Describe the system resources: skilled personnel required to build, use, and maintain the system? physical space, power, heating, air conditioning, schedule? funding? hardware/software/tools? >
 
-| No. | RR |
+| No. | RR1 |
 | --- | --- |
 | Statement | The software shall rely on Doxygen as a resource. |
 | Source | The customer. |
