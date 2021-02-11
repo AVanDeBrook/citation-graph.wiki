@@ -139,7 +139,7 @@ TODO.
 
 | No. | IR1 |
 | --- | --- |
-| Statement | The paper provided to the program shall be in a LaTeX or BibTeX format and have a '.tex' and/or '.bib' file extension for their respective formats. |
+| Statement | The program shall accept files in LaTeX format with a '.tex' file extension. |
 | Source | Development team. |
 | Dependency | FR1, FR2. |
 | Conflicts | None. |
@@ -149,6 +149,16 @@ TODO.
 
 | No. | IR2 |
 | --- | --- |
+| Statement | The program shall accept files in BibTex format with a '.bib' file extension. |
+| Source | Development team. |
+| Dependency | FR1, FR2. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | A file with an extension other than .tex or .bib inputted will cause a notification of failure. |
+| Revision History | Created: v1.0. |
+
+| No. | IR3 |
+| --- | --- |
 | Statement | The citation graph shall update when attributes are changed or modified. |
 | Source | The development team. |
 | Dependency | None. |
@@ -157,7 +167,7 @@ TODO.
 | Evaluation Method | The new paper name shows on the webpage after update. |
 | Revision History | Created version 1.0. |
 
-| No. | IR3 |
+| No. | IR4 |
 | --- | --- |
 | Statement | The outputted citation graph shall regenerate upon update to the reference connections. |
 | Source | The development team. |
@@ -167,7 +177,7 @@ TODO.
 | Evaluation Method | The new graph connection shows on the webpage after update. |
 | Revision History | Created version 1.0. |
 
-| No. | IR4 |
+| No. | IR5 |
 | --- | --- |
 | Statement | The paper attribute list shall update upon modification. |
 | Source | The development team. |
@@ -177,7 +187,7 @@ TODO.
 | Evaluation Method | The new attribute(s) show on the webpage after update. |
 | Revision History | Created version 1.0. |
 
-| No. | IR5 |
+| No. | IR6 |
 | --- | --- |
 | Statement | Paper attributes shall be primarily ASCII characters in the UTF-8 encoding format. Any special unicode characters shall either be rejected by the program or not be expected to convert or display properly. |
 | Source | Development team. |
@@ -187,7 +197,7 @@ TODO.
 | Evaluation Method | An attempt to add an attribute with a special symbol fails, resulting in some kind of notification to the user. |
 | Revision History | Created version 1.0. |
 
-| No. | IR6 |
+| No. | IR7 |
 | --- | --- |
 | Statement | TODO The inputted (paper attribute) shall be (type). Ex: The inputted paper attribute author should be a String of less than 50 characters. |
 | Source | The development team. |
