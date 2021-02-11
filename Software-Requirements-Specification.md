@@ -9,7 +9,7 @@
 
 | Version/Author      | Date |
 |    :----:   |    :----:   |
-| 1.0      | 2.8.2021      |
+| 1.0      | 2.11.2021      |
 
 ## Table of Contents
 * [**Introduction**](#section-1-introduction)
