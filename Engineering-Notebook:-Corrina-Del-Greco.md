@@ -18,31 +18,31 @@
 * Met with Liu and team, updated page^
 * Edited readme.md and wiki homepage to include application background
 
-### 2/1/2020
+### 2/1/2021
 * Started GitHub wiki
    * Created enginerring notebook pages for team members
    * Transfered over whatever was useful from our [old Wiki](https://github.com/AVanDeBrook/c-dependency-graph/wiki)
    * Created home page
    * Created sidebar
 
-### 1/28/2020
+### 1/28/2021
 * Met with team in person to discuss initial design
    * First meeting with new memebr, Sultan
    * Took rough notes, will later be captured in a [wiki page](google.com)
 
-### 1/27/2020
+### 1/27/2021
 * Attempted to meet, rescheduled for 1/28/2020
 
-### 1/26/2020
+### 1/26/2021
 * Met with Liu to discuss proposal
    * Clarified we're not automating using the web: user manaully inputs LaTex paper and manually enters additional info
 
-### 1/25/2020
+### 1/25/2021
 * Met with team to discuss project
    * Determined it would be near impossible to automate retreiving info from the web
    * Brainstormed other features to add to citation tool
    * Wrote proposal to email Liu
 
-### 1/21/2020
+### 1/21/2021
 * Team met with Liu to discuss project
    * Liu proposed citation graph tool, a tree graph showing research papers' citations referencing other research papers
