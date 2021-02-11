@@ -7,7 +7,7 @@
 ### 2/2/2021 
 * Met with professor Liu and the team. 
 * Joined Github. 
-> Looked at the previous notes to know about what we are working on.
+  * Looked at the previous notes to know about what we are working on.
 ### 2/11/2021
 * 
 *
