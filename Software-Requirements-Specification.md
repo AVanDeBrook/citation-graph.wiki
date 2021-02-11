@@ -38,15 +38,19 @@
 The product to be produced is a web-based tool with which a user can input research papers, view graphs of the citations, and add necessary info. 
 
 ### Definitions, Acronyms, and Abbreviations
-* Doxygen - A tool for generating software reference documentation.
+* BibTeX - A bibliography system/format meant to be used as an extension to LaTeX
+* Doxygen - A tool for generating software reference documentation
+* LaTeX - A typesetting system/format for writing papers and documentation
 
 ### Section 2: Product Overview
 
 #### Assumptions
-* It is assumed that Doxygen is available.
+Assume all the necessary software and dependencies are available (either for installation by the user or to be packaged with the final product). The user will have the LaTeX form of their paper available and is able to input extra relevant information about the paper as needed.
 
 #### Stakeholders
-* Customer, Jianhua Liu: The interests of the customer is to use the product in his research efforts to fill in gaps of similar existing software. 
+* Customer: Jianhua Liu
+  * The customer's interest is to fill in gaps left my other products that provide a similar service to ours to help bolster research efforts.
+* Product Owner: David Jefts
 
 #### Use Case Diagram
 TODO.
@@ -55,18 +59,6 @@ TODO.
 * Use Case 2: TODO.
 
 ### Section 3: Specific Requirements
-
-< TODO REMOVE copy requirement template from here >
-
-| No. | XXX |
-| --- | --- |
-| Statement | The "shall" statement of the requirement |
-| Source | Source of the requirement |
-| Dependency | List each other requirement on which satisfaction of this requirement depends (may be "None") |
-| Conflicts | List each other requirements with which this requirement conflicts (may be "None") |
-| Supporting Material | List any supporting diagrams, lists, memos, etc. |
-| Evaluation Method | How can you tell if the completed system satisfies this requirement? |
-| Revision History | Who, when, what |
 
 < TODO REMOVE copy requirement template from here >
 
@@ -81,11 +73,10 @@ TODO.
 | Revision History | Created version 1.0. |
 
 #### 3.1 Functional Requirements
-< TODO REMOVE Describe the fundamental actions that the system must perform. Functional requirements can be partitioned into subfunctions or subprocesses. Note: the System design partition does not have to correspond with the functional requirements partition. Functional requirements include: validity checks on the inputs, exact sequence of operations, responses to abnormal situations, relationship of outputs to inputs, input/output sequences, formulas for input to output conversion, etc. >
 
-| No. | FR |
+| No. | FR1 |
 | --- | --- |
-| Statement | The user shall be able to input a research paper that has associated LaTex and BibTex files. |
+| Statement | The user shall be able to input a research paper in the LaTeX typesetting format. It may also use BibTeX for bibliographies, citations, and references. |
 | Source | The customer. |
 | Dependency | IR. |
 | Conflicts | None. |
@@ -93,29 +84,30 @@ TODO.
 | Evaluation Method | The inputted file is stored by the system. |
 | Revision History | Created version 1.0. |
 
-| No. | FR |
+| No. | FR2 |
 | --- | --- |
 | Statement | The user shall be notified if their research paper failed to be input. |
 | Source | The development team. |
 | Dependency | FR, IR. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | The notification appears and states the reason for failure. |
+| Evaluation Method | A paper in an invalid format (e.g. docx, pdf, etc.) will be input and the program will inform/notify the user of its failure to analyze the document. |
 | Revision History | Created version 1.0. |
 
-| No. | FR |
+| No. | FR3 |
 | --- | --- |
-| Statement | The software shall display a citation graph. |
+| Statement | The software shall display a graph which represents how one paper interacts with or references other papers. |
 | Source | The customer. |
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | Multiple papers are inputted and a citaiton graph is shown with nodes representing papers and connections representing references. |
+| Evaluation Method | Multiple papers are inputted and a graph is shown with nodes representing papers and connections representing references. |
 | Revision History | Created version 1.0. |
 
-| No. | FR |
+TODO: Check this req
+| No. | FR4 |
 | --- | --- |
-| Statement | A paper's attribute shall consist of a identifier and a value (ie. author, "Corrina"). |
+| Statement | A paper's attribute shall consist of an identifier and a value (i.e. author, "Corrina"). |
 | Source | The development team. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -123,42 +115,41 @@ TODO.
 | Evaluation Method | An attribute with identifier and value is associated with an inputted paper. |
 | Revision History | Created version 1.0. |
 
-| No. | FR |
+| No. | FR5 |
 | --- | --- |
-| Statement | The software shall display a paper's attributes. |
+| Statement | The software shall display a paper's attributes, such as its author(s), publication date, title, source, etc (to be added later). |
 | Source | The customer. |
 | Dependency | FR. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | A webpage displays the attribute list for an inputted paper. |
+| Evaluation Method | The webpage will show the paper's attributes either on the graph node, a sidebar, or both. |
 | Revision History | Created version 1.0. |
 
-| No. | FR |
+| No. | FR6 |
 | --- | --- |
-| Statement | The user shall be able to add an attribute to a paper's list of attribtues. |
+| Statement | The user shall be able to add additional attributes to an existing paper or papers. |
 | Source | The customer. |
 | Dependency | FR. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | An attribute created by the user after the time of inputting the paper is a part of the paper's attribute list. |
+| Evaluation Method | Affirm that an attribute created after the paper was initially provided the program is present upon its input by the user. Also, ensure that this new attribute is persistent upon reloading the program or refreshing the web page. |
 | Revision History | Created version 1.0. |
 
 #### 3.2 Interface Requirements
-< TODO REMOVE Describe the interactions of the system with other entities. Interface requirements include a precise description of the protocol for each interface: what data items are input, what data items are output, what is the data type, the format, and the possible range of values for each data item? (i.e. what is the "domain" of this data item?) how accurate must each data item be? how often will each data item be received or sent? timing issues (synchronous/asynchronous), how many will be received or sent in a particular time period? how accurate must the data be? >
 
-| No. | IR |
+| No. | IR1 |
 | --- | --- |
-| Statement | The inputed research paper shall have an extension of .tex or .bib. |
-| Source | The development team. |
-| Dependency | FR. |
+| Statement | The paper provided to the program shall be in a LaTeX or BibTeX format and have a '.tex' and/or '.bib' file extension for their respective formats. |
+| Source | Development team. |
+| Dependency | FR1, FR2. |
 | Conflicts | None. |
 | Supporting Material | None. |
 | Evaluation Method | A file with an extension other than .tex or .bib inputted will cause a notification of failure. |
-| Revision History | Created version 1.0. |
+| Revision History | Created: v1.0. |
 
-| No. | IR |
+| No. | IR2 |
 | --- | --- |
-| Statement | The outputted citation graph shall regenerate upon update to the paper names. |
+| Statement | The citation graph shall update when attributes are changed or modified. |
 | Source | The development team. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -166,7 +157,7 @@ TODO.
 | Evaluation Method | The new paper name shows on the webpage after update. |
 | Revision History | Created version 1.0. |
 
-| No. | IR |
+| No. | IR3 |
 | --- | --- |
 | Statement | The outputted citation graph shall regenerate upon update to the reference connections. |
 | Source | The development team. |
@@ -176,9 +167,9 @@ TODO.
 | Evaluation Method | The new graph connection shows on the webpage after update. |
 | Revision History | Created version 1.0. |
 
-| No. | IR |
+| No. | IR4 |
 | --- | --- |
-| Statement | The outputted paper attribute list shall regenerate upon update. |
+| Statement | The paper attribute list shall update upon modification. |
 | Source | The development team. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -186,17 +177,17 @@ TODO.
 | Evaluation Method | The new attribute(s) show on the webpage after update. |
 | Revision History | Created version 1.0. |
 
-| No. | IR |
+| No. | IR5 |
 | --- | --- |
-| Statement | Paper attributes shall not contain special symbols. |
-| Source | The development team. |
+| Statement | Paper attributes shall be primarily ASCII characters in the UTF-8 encoding format. Any special unicode characters shall either be rejected by the program or not be expected to convert or display properly. |
+| Source | Development team. |
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | An attempt to add an attribute with a special symbol fails. |
+| Evaluation Method | An attempt to add an attribute with a special symbol fails, resulting in some kind of notification to the user. |
 | Revision History | Created version 1.0. |
 
-| No. | IR |
+| No. | IR6 |
 | --- | --- |
 | Statement | TODO The inputted (paper attribute) shall be (type). Ex: The inputted paper attribute author should be a String of less than 50 characters. |
 | Source | The development team. |
@@ -209,7 +200,7 @@ TODO.
 #### 3.3 Physical Environment Requirements
 < TODO REMOVE Describe the environment in which the system must operate. Physical environment requirements include: type of equipment/environment on which the system must run, location of the equipment, environmental considerations: temperature, humidity >
 
-| No. | PER |
+| No. | PER1 |
 | --- | --- |
 | Statement | The software shall be accessible through a web browser. |
 | Source | The development team. |
@@ -219,7 +210,7 @@ TODO.
 | Evaluation Method | Manual check. |
 | Revision History | Created version 1.0. |
 
-| No. | PER |
+| No. | PER2 |
 | --- | --- |
 | Statement | The software shall not depend on which operating system is used. |
 | Source | The development team. |
