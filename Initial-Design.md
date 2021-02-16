@@ -1,5 +1,8 @@
 ## Initial design notes, work in progress
 
+#### Design Flow Chart 2/16/2021
+![Design Flow Chart](https://github.com/AVanDeBrook/citation-graph/blob/main/wiki/DesignFlowChart.png)
+
 #### High level design:
 * The user inputs their research paper(s). The program requires it to be in LaTex with BibTex.
 * The program uses the BibTex to create a file in a language that Doxygen can handle, we've chosen C.
@@ -43,20 +46,17 @@
    * Later, if possible, label connections with purpose
 * A forms GUI is fancy, the user can modify feilds using a text editor for now.
 
-#### Future possibility: SQL database
+#### SQL database idea (scratched for now)
 * Rather than rewriting the files, the original data from the files is stored in the database and further additions/modifications are done with SQL.
 * Attributes directly from paper (BibTex) are inserted into the database, immodifiable (boolean flag ie. Author = Corrina, author_editable = false)
 * The graph is not regenerated because the nodes are only paper names, which do not change.
 * Other information than that^ cannot be displayed using Doxygen HTML because we want to include manually entered data from the database. Requires more GUI work.
 * Click on a node of the graph (paper name) and it opens a sidebar (or other page) to display database information.
 * Manually added information goes into database, IS modifiable, does not need to be added to C code.
-* Faster than plain file structure because no regeneration or rewriting is needed.
+* Possibly faster than plain file structure because no regeneration or rewriting is needed.
 
 #### Other ideas/considerations:
 * Input sanitization on manually entered information
 * Authorization needed for users to modify
 * Noting who contributed what
 * Search bar, SQL query the db for a paper name
-
-#### Design Flow Chart 2/16/2021
-![Design Flow Chart](https://github.com/AVanDeBrook/citation-graph/blob/main/wiki/DesignFlowChart.png)
