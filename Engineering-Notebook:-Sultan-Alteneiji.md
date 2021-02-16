@@ -18,8 +18,11 @@
 ### 2/11/2021
 * Worked on the SRS
   * Should be done today.
-* I got assigned to do some
-*
+* I got assigned to do some tasks with the team.
+  * For example SDS v1.
 ### 2/16/2021
-* Worked on the SDS
-  * 
+* Worked on the SDS.
+  * We make everything clear.
+* I got assigned to do some tasks with Samantha.
+  * For example Research Other Citation Graph. 
+  * We are going  
