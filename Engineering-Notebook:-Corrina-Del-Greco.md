@@ -8,9 +8,12 @@
 * Converted SRS from wiki to a document for David.
    * Every requirement table needed extra spaces removed/columns adjusted.
    * Downloaded as a PDF and uploaded with Git to the deliverables folder.
-* Talked with Aaron about what is currently in Git.
 * Assigned tasks, I'm doing BibTex to C.
-* Added notes from Liu to Initial Design wiki.
+   * Talked with Aaron about what is currently in Git.
+* Added to Initial Design wiki.
+   * Added notes from an old meeting with Liu.
+   * Created design flow chart.
+      * Used draw.io, downloaded as an image, uploaded with Git to wiki folder, added link to picutre to Initial Design wiki so it'll show.
 
 ### 2/11/2021
 * Met with team to finish SRS.
