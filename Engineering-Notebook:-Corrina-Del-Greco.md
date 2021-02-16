@@ -1,5 +1,14 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 2/16/2021
+* Created Use Case Diagram for project.
+   * Used draw.io, downloaded as an image, uploaded with Git to wiki folder, added link to picutre to SRS wiki so it'll show.
+   * Wrote use case descriptions for SRS.
+   * Made some other minor changes to the SRS.
+* Converted SRS from wiki to a document for David.
+   * Every requirement table needed extra spaces removed/columns adjusted.
+   * Downloaded as a PDF and uploaded with Git to the deliverables folder.
+
 ### 2/11/2021
 * Met with team to finish SRS.
 
