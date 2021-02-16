@@ -1,6 +1,6 @@
 ## Initial design notes, work in progress
 
-#### Design Flow Chart 2/16/2021
+#### Design Flow Chart 2/16/2021:
 ![Design Flow Chart](https://github.com/AVanDeBrook/citation-graph/blob/main/wiki/DesignFlowChart.png)
 
 #### High level design:
@@ -46,7 +46,7 @@
    * Later, if possible, label connections with purpose
 * A forms GUI is fancy, the user can modify feilds using a text editor for now.
 
-#### SQL database idea (scratched for now)
+#### SQL database idea (scratched for now):
 * Rather than rewriting the files, the original data from the files is stored in the database and further additions/modifications are done with SQL.
 * Attributes directly from paper (BibTex) are inserted into the database, immodifiable (boolean flag ie. Author = Corrina, author_editable = false)
 * The graph is not regenerated because the nodes are only paper names, which do not change.
