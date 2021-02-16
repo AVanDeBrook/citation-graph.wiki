@@ -58,4 +58,5 @@
 * Noting who contributed what
 * Search bar, SQL query the db for a paper name
 
-### 
+### Design Flow Chart 2/16/2021
+![Design Flow Chart](https://github.com/AVanDeBrook/citation-graph/blob/main/wiki/DesignFlowChart.png)
