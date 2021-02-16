@@ -13,7 +13,7 @@
 * Added to Initial Design wiki.
    * Added notes from an old meeting with Liu.
    * Created design flow chart.
-      * Used draw.io, downloaded as an image, uploaded with Git to wiki folder, added link to picutre to Initial Design wiki so it'll show.
+      * Used draw.io, downloaded as an image, uploaded with Git to wiki folder, added link to picutre to [Initial Design wiki](https://github.com/AVanDeBrook/citation-graph/wiki/Initial-Design) so it'll show.
 
 ### 2/11/2021
 * Met with team to finish SRS.
@@ -46,7 +46,7 @@
 ### 1/28/2021
 * Met with team in person to discuss initial design
    * First meeting with new memebr, Sultan
-   * Took rough notes, will later be captured in a [wiki page](google.com)
+   * Took rough notes, will later be captured in a wiki page
 
 ### 1/27/2021
 * Attempted to meet, rescheduled for 1/28/2020
