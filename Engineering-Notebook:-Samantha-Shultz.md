@@ -26,6 +26,7 @@
   * Using the SDS from last semester and Dr. Akbas' example as a reference on how to fill out each part
   * This is due Thursday (the 18th)
 * Once all of this documentation is done, we can really start going hard on the project
-  * Still need to split up tasks
+  * Tasks have been split up
   * Did some research on how to work with a GUI and Doxygen 
+  * Need to start research on other citation graphs 
 * Started the Test Plan outline
