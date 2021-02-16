@@ -21,3 +21,11 @@
   * Completed the document 
 * I assigned some tasks to group members on the scrum board
   * We need to further discuss more of the tasks and need to assign them all to members
+### 2/16/2021
+* Worked on the SDS 
+  * Using the SDS from last semester and Dr. Akbas' example as a reference on how to fill out each part
+  * This is due Thursday (the 18th)
+* Once all of this documentation is done, we can really start going hard on the project
+  * Still need to split up tasks
+  * Did some research on how to work with a GUI and Doxygen 
+* Started the Test Plan outline
