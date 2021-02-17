@@ -91,6 +91,7 @@ TODO.
 ## ***4. Detailed Design***
 ### 4.1 Software Detailed Design
 TODO.
+![Design Flow Chart](https://github.com/AVanDeBrook/citation-graph/blob/main/wiki/DesignFlowChart.png)
 ### 4.2 Internal Communications Detailed Design
 TODO.
 
