@@ -1,5 +1,14 @@
 # Engineering Notebook: Luis Mora
 
+### 2/17/2021
+ * Worked on SDD
+
+### 2/16/2021
+ * Divided up tasks with the group. Will be responsible for scripting. 
+
+### 2/11/2021
+ * Finished SRS
+
 ### 2/9/2021
  * Contributed to the SRS
 
