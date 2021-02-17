@@ -9,7 +9,7 @@
 
 | Version/Author      | Date |
 |    :----:   |    :----:   |
-| 1.0      | XX.XX.XXXX      |
+| 1.0      | 02.17.2021      |
 
 ## ***Table of Contents***
 [**1. Introduction**](#1-introduction)
@@ -47,21 +47,32 @@ _The System Design Document describes the system requirements, operating environ
 
 ## ***1. Introduction***
 ### 1.1 Purpose and Scope
-TODO.
+
+ The purpose of the project is to design a tool which a user can use to see the dependencies between a paper and its references. The user will be able to view the dependencies of the papers and will be able to edit any information that the database contains. Every paper added will contribute to the information in the database used for information look-ups.
+
 ### 1.2 Project Executive Summary
-TODO.
+  
+  The project relies on various different software and frameworks. Doxygen, HTML, CSS, C, LaTex, and BibTex are all being used to create the tool. The project will be be undertaken within 3 sprints. The first sprint will mostly consist of research to be able to decide which method will be used to approach the creation of the tool. 
+
 #### 1.2.1 System Overview
-TODO.
+
+  The system will accept papers that contain references in the .tex format and output a visual dependency graph that shows the dependencies between the paper and its references. 
+
 #### 1.2.2 Design Constraints
-TODO.
+
+  The system is limited by the languages that Doxygen can interpret into graphs. The team will have to choose whether to extend Doxygen's functionality to interpret .tex files, or they will have to create a tool that translates .tex files to a language that Doxygen understands.  
+
 #### 1.2.3 Future Contingencies
-TODO.
+
+  Doxygen includes default layouts to display the graphical information. Editing the layouts is not possible; however, to display edited information, a custom layout will be better. The team will have to determine whether or not they create a tool to handle the GUI functionality extension.
+
 ### 1.3 Document Organization
 TODO.
 ### 1.4 Project References
 TODO.
 ### 1.5 Glossary
-  * TODO - TODO.
+  * .tex, LaTex
+  * BibTex
 
 ## ***2. System Architecture*** 
 TODO.
