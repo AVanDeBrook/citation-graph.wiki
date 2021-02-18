@@ -1,5 +1,14 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 2/18
+* Refining/creating code to grab important sections from the paper (have the abstract working so far, working on citations/contributions next).
+* Started on manually generated graphs. Using example papers first to keep things simple and then expanding from there.
+
+### 2/16
+* Finally created a system design (for the back-end at least). Still need to come up with ideas for the front end design.
+  * Thinking of using Flask for ease of use between front and back ends
+* Created/cleaned up some code to give us a starting point on the parser modules
+
 ### 2/10
 * Figured out some details for the LaTeX parser, starting writing some code to find important sections (e.g. Abstract, Citations, etc.)
   * Need to convert to classes for modularity when using it in a 'back-end'
