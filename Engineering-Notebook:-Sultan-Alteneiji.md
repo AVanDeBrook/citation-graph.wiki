@@ -21,10 +21,16 @@
 * I got assigned to do some tasks with the team.
   * For example SDS v1.
 ### 2/16/2021
-* Worked on the SDS.
+* Worked on the SDD.
   * We make everything clear.
 * I got assigned to do some tasks with Samantha.
   * For example Research Other Citation Graph. 
   * We are going to compare it with our project.
 ### 2/18/2021
-* 
+* Worked on the SDD
+  * It's almost done.
+  * Due date to submit the SDD will be today.
+* Found some of the citation graphs.
+  * There too many but we got the one that similar to our project.
+  * We are not done yet because we have to compare it to our project.
+  * Here is the website that I found: https://citation-graph.readthedocs.io/en/latest/
