@@ -33,3 +33,11 @@
 * Started the Test Plan outline
 
 ### 2/18/2021
+* SDS due today
+  * Filled out some sections
+  * Went over some sections that other members worked on
+* Found some citation graph projects
+  * https://lanstonchu.wordpress.com/2020/08/10/automatic-generation-of-academic-citation-graph-java-version/
+    * This looks a bit similar to what the group had in mind for the project
+    * Still need to document findings on this
+    * Need to do a compare/contrast with our own project 
