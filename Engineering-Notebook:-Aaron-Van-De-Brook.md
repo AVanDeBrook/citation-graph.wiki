@@ -3,6 +3,7 @@
 ### 2/18
 * Refining/creating code to grab important sections from the paper (have the abstract working so far, working on citations/contributions next).
 * Started on manually generated graphs. Using example papers first to keep things simple and then expanding from there.
+* Going to start messing with flask this weekend so we can have some semblance of a prototype for the demo.
 
 ### 2/16
 * Finally created a system design (for the back-end at least). Still need to come up with ideas for the front end design.
