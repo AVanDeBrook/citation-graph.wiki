@@ -1,5 +1,14 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 2/18/2021
+* Added to Initial Design wiki.
+   * Added notes from an old meeting with Liu.
+   * Created design flow chart.
+      * Used draw.io, downloaded as an image, uploaded with Git to wiki folder, added link to picutre to [Initial Design wiki](https://github.com/AVanDeBrook/citation-graph/wiki/Initial-Design) so it'll show.
+* Worked on SDD
+   * Reviewed and made minor edits to Luis' contribution to the SDD
+   * Worked on unfinished sections of the SDD
+
 ### 2/16/2021
 * Created Use Case Diagram for project.
    * Used draw.io, downloaded as an image, uploaded with Git to wiki folder, added link to picutre to SRS wiki so it'll show.
@@ -10,10 +19,6 @@
    * Downloaded as a PDF and uploaded with Git to the deliverables folder.
 * Assigned tasks, I'm doing BibTex to C.
    * Talked with Aaron about what is currently in Git.
-* Added to Initial Design wiki.
-   * Added notes from an old meeting with Liu.
-   * Created design flow chart.
-      * Used draw.io, downloaded as an image, uploaded with Git to wiki folder, added link to picutre to [Initial Design wiki](https://github.com/AVanDeBrook/citation-graph/wiki/Initial-Design) so it'll show.
 
 ### 2/11/2021
 * Met with team to finish SRS.
