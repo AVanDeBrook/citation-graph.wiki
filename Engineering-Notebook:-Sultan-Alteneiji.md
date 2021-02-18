@@ -29,7 +29,7 @@
 ### 2/18/2021
 * Worked on the SDD
   * It's almost done.
-  * Due date to submit the SDD will be today.
+  * The due date to submit the SDD is today.
 * Found some of the citation graphs.
   * There too many but we got the one that similar to our project.
   * We are not done yet because we have to compare it to our project.
