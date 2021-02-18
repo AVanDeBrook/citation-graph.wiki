@@ -71,7 +71,7 @@ _The System Design Document describes the system requirements, operating environ
   This System Design Document is organized into six sections, including this introduction section. Following this, the document will go over the system architecture, the human-machine interface, the software and internal communications design, external interfaces, and the system integrity controls
 
 ### 1.4 Project References
-  * System Requirements Specification Document (https://github.com/AVanDeBrook/c-citation-graph/wiki/SRS)
+  * [System Requirements Specification Document](https://github.com/AVanDeBrook/c-citation-graph/wiki/SRS)
 
 ### 1.5 Glossary
   * .tex, LaTex
