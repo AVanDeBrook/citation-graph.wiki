@@ -1,5 +1,8 @@
 # Engineering Notebook: Luis Mora
 
+### 2/18/2021
+ * Worked on SDD
+
 ### 2/17/2021
  * Worked on SDD
 
