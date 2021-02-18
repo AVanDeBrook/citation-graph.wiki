@@ -67,9 +67,12 @@ _The System Design Document describes the system requirements, operating environ
   Doxygen includes default layouts to display the graphical information. Editing the layouts is not possible; however, to display edited information, a custom layout will be better. The team will have to determine whether or not they create a tool to handle the GUI functionality extension.
 
 ### 1.3 Document Organization
-TODO.
+
+  This System Design Document is organized into six sections, including this introduction section. Following this, the document will go over the system architecture, the human-machine interface, the software and internal communications design, external interfaces, and the system integrity controls
+
 ### 1.4 Project References
-TODO.
+  * System Requirements Specification Document (https://github.com/AVanDeBrook/c-citation-graph/wiki/SRS)
+
 ### 1.5 Glossary
   * .tex, LaTex
   * BibTex
