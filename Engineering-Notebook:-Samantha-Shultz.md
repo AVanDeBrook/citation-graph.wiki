@@ -21,6 +21,7 @@
   * Completed the document 
 * I assigned some tasks to group members on the scrum board
   * We need to further discuss more of the tasks and need to assign them all to members
+
 ### 2/16/2021
 * Worked on the SDS 
   * Using the SDS from last semester and Dr. Akbas' example as a reference on how to fill out each part
@@ -30,3 +31,5 @@
   * Did some research on how to work with a GUI and Doxygen 
   * Need to start research on other citation graphs 
 * Started the Test Plan outline
+
+### 2/18/2021
