@@ -48,7 +48,7 @@ _The System Design Document describes the system requirements, operating environ
 ## ***1. Introduction***
 ### 1.1 Purpose and Scope
 
- The purpose of the project is to design a tool which a user can use to see the dependencies between a paper and its references. The user will be able to view the dependencies of the papers and will be able to edit any information that the database contains. Every paper added will contribute to the information in the database used for information look-ups.
+  The purpose of the project is to create a tool which a user can use to see the dependencies between a paper and its references. The user will be able to view the dependencies between the papers and will be able to add to and modify information about the papers. Every paper added will contribute to the database used for information look-ups.
 
 ### 1.2 Project Executive Summary
   
@@ -56,11 +56,11 @@ _The System Design Document describes the system requirements, operating environ
 
 #### 1.2.1 System Overview
 
-  The system will accept papers that contain references in the .tex format and output a visual dependency graph that shows the dependencies between the paper and its references. 
+  The system will accept papers that contain references in the .tex format and output a visual dependency graph that shows the dependencies between the paper and its references.
 
 #### 1.2.2 Design Constraints
 
-  The system is limited by the languages that Doxygen can interpret into graphs. The team will have to choose whether to extend Doxygen's functionality to interpret .tex files, or they will have to create a tool that translates .tex files to a language that Doxygen understands.  
+  The system is limited by the languages that Doxygen can interpret to create the graphs. The team will have to choose whether to extend Doxygen's functionality to interpret .tex files, or they will have to create a tool that translates .tex files to a language that Doxygen understands.  
 
 #### 1.2.3 Future Contingencies
 
@@ -68,7 +68,7 @@ _The System Design Document describes the system requirements, operating environ
 
 ### 1.3 Document Organization
 
-  This System Design Document is organized into six sections, including this introduction section. Following this, the document will go over the system architecture, the human-machine interface, the software and internal communications design, external interfaces, and the system integrity controls
+  This System Design Document is organized into six sections, including this introduction section. Following this, the document will go over the system architecture, the human-machine interface, the software and internal communications design, external interfaces, and the system integrity controls.
 
 ### 1.4 Project References
   * [System Requirements Specification Document](https://github.com/AVanDeBrook/c-citation-graph/wiki/SRS)
