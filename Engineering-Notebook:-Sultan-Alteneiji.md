@@ -25,4 +25,6 @@
   * We make everything clear.
 * I got assigned to do some tasks with Samantha.
   * For example Research Other Citation Graph. 
-  * We are going  
+  * We are going to compare it with our project.
+### 2/18/2021
+* 
