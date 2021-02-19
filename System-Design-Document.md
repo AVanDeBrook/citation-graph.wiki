@@ -206,4 +206,4 @@ The API endpoints have not yet been fully detailed. Not many are planned for use
 
 ## ***6. System Integrity Controls***
 
-TODO.
+In any important information should be a security program to save it from loss or steal or even from changing the information. there are specific things that the user has to access the information. also, the information will not be given to anyone except those who want to add or change something specific. The security in this program is similar to a username and password. Therefore, to gets these kinds of information will be so hard and not easy. Also, any changing or adding will be on the information will be marked, including time and date. In this case, the user will know if there is something wrong. In the conclusion, we will be covering all the gaps that maybe someone will get into it and there are more questions about security that will shows if they try to do something. 
