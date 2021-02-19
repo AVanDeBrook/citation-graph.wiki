@@ -198,11 +198,11 @@ This section will examine the external systems that will interact with the Citat
 
 ### 5.1 Interface Architecture
 
-TODO.
+At the current phase of the design, the only systems that will be able to interact with the system are web browsers and other programs that can make individual API calls (like curl). To make it easy to communicate with the browser, HTML, CSS, and JavaScript will be used to style the front-end and interact with the other system components. HTML and CSS will be used to provide a GUI for the user and JavaScript will be used to make client-side requests to the server operating in the "back-end".
 
 ### 5.2 Interface Detailed Design
 
-TODO.
+The API endpoints have not yet been fully detailed. Not many are planned for use as of sprint 1. As the system becomes more fully developed the API documentation will be added here as well as in the README and/or other wikis.
 
 ## ***6. System Integrity Controls***
 
