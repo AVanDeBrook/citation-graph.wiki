@@ -179,7 +179,3 @@ TODO.
 ## ***6. System Integrity Controls***
 
 TODO.
-
-## ***Appendix A: TODO***
-
-TODO.
