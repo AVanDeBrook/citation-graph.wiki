@@ -57,21 +57,21 @@ This section provides an overview of the Citation Graph project and shows the fr
 
 #### 1.2.1 System Overview
 
-The system is a web-based tool with which a user can input research papers, view graphs of the citations, and add necessary info. The system will accept research papers that contain references in the LaTex/BibTex format in order to output a visual dependency graph that shows the dependencies between the paper and its references. Though tools exist that do this, an important contribution is that the system will allow the user to modify and add information about the papers. The diagram below shows interfaces to external systems and a high-level view of the requirements the system will fulfill.  
+The system is a web-based tool with which a user can input research papers, view graphs of the citations, and add necessary info. The system will accept research papers that contain references in the LaTex/BibTex format in order to output a visual dependency graph that shows the dependencies between the paper and its references. An important contribution that this project will give to already developed citation graphs is the allowance for the user to modify and add information about the papers. The diagram below shows interfaces to external systems and a high-level view of the requirements the system will fulfill.  
 
 ![Use Case Diagram](https://github.com/AVanDeBrook/citation-graph/blob/main/wiki/UseCaseDiagramV1.png)  
 
 The purpose of the project is to create a tool which a user can use to see the dependencies between a paper and its references. The user will be able to view the dependencies between the papers and will be able to add to and modify information about the papers. Every paper added will contribute to the database used for information look-ups.  
 
-The project relies on various different software and frameworks. Doxygen, HTML, CSS, C, LaTex, and BibTex are all being used to create the tool. The project will be be undertaken within 3 sprints. The first sprint will mostly consist of research to be able to decide which method will be used to approach the creation of the tool.
+The project relies on various different software and frameworks. Doxygen, HTML, CSS, C, LaTex, and BibTex are all being used to create the tool. The project will be be undertaken within three sprints. The first sprint will mostly consist of research to be able to decide which method will be used to approach the creation of the tool, and the following sprints will produce the final usable product. 
 
 #### 1.2.2 Design Constraints
 
-The largest constraint in the system design is that Doxygen, the tool used to generate the graph documentation, cannot take LaTex or BibTex as an input. A trade-off analysis was conducted to determine if the developement team would extend Doxygen's functionality to interpret LaTex files, or create a tool that translates LaTex files to a language that Doxygen can interpret, like C. The latter option was chosen.
+The largest constraint in the system design is that Doxygen, the tool used to generate the graph documentation, cannot take LaTex or BibTex as an input. A trade-off analysis was conducted to determine if the developement team would extend Doxygen's functionality to interpret LaTex files or create a tool that translates LaTex files to a language that Doxygen can interpret, like C. The latter option was chosen.
 
 #### 1.2.3 Future Contingencies
 
-Doxygen includes default layouts to display the graphical information. Editing the layouts is not possible; however, to display edited information, a custom layout will be better. The team will have to determine whether or not they create a tool to handle the GUI functionality extension.
+Doxygen includes default layouts to display the graphical information. Editing the layouts is not possible; however, to display edited information, a custom layout will be better. The team will have to determine whether or not they can create a tool to handle the GUI functionality extension.
 
 ### 1.3 Document Organization
 
@@ -97,15 +97,15 @@ Note: As of version 1.0 of this document, the primary concern is the back-end de
 
 The system accepts the user's research paper(s). The system requires it to be in LaTex with BibTex.  
 
-The system uses the BibTex to create a file in a language that Doxygen can handle, C. BibTex resembles a dictionary (ie. author="Corrina") of attributes (information about the paper). Doxygen cannot handle BibTex, however, so the system will convert it to C. The C code will not be functional, it's simply a way to speak to Doxgyen in a language it will understand.  
+The system uses the BibTex to create a file in a language that Doxygen can handle, of which we are using C. BibTex resembles a dictionary (i.e. author="Corrina") of attributes (information about the paper). Doxygen cannot handle BibTex, so the system will convert it to C. The C code will not be functional, it's simply a way to speak to Doxgyen in a language it will understand.  
 
-Doxygen generates the graph using the C code. Doxygen provides HTML for our GUI. Graph nodes are paper names. Graph connections are the references to other papers. A purely Doxygen-generated front end is initial. Later, the developers may make their own front-end.  
+Doxygen generates the graph using the C code and it provides HTML for our GUI. Graph nodes are paper names and graph connections are the references to other papers. A purely Doxygen-generated front end will be the initial design, though later, the developers may make their own front-end.  
 
-The user can modify and add fields. The program will rewrite the files that are used by Doxygen to regenerate the graph. Initially, this can be done by the user editing the files in a text editor. Later, the developers could create their own GUI with fill-able forms. For example, a new page opens for Paper A with a form to change existing fields like author or add new fields like summary.
+The user can modify and add fields and the program will rewrite the files that are used by Doxygen to regenerate the graph. Initially, this can be done by the user editing the files in a text editor and later the developers could create their own GUI with fillable forms. For example, a new page opens for Paper A with a form to change existing fields such as the author or allow to add new fields such as a summary.
 
 ### 2.2 Internal Communications Architecture
 
-The entire system is separated into two "ends" a "front-end" responsible for managing input to and output of the system and a "back-end" responsible for processing and managing data. Communication within the respective "ends" of the system will be done simply through function calls. However, communication between "ends" is done through REST API calls to endpoints in the back-end which will be expedited by Flask. Endpoints are set up in the back-end to handle and serve requests for information such as graph trees, paper information and etc. as applicable and/or necessary.
+The entire system is separated into two "ends". A "front-end" responsible for managing input to and output of the system and a "back-end" responsible for processing and managing data. Communication within the respective "ends" of the system will be done simply through function calls. However, communication between "ends" is done through REST API calls to endpoints in the back-end which will be expedited by Flask. Endpoints are set up in the back-end to handle and serve requests for information such as graph trees, paper information, etc. as applicable and/or as necessary.
 
 ## ***3. Human-Machine Interface***
 
@@ -113,9 +113,9 @@ This section provides the detailed design of the system inputs and outputs relat
 
 ### 3.1 Inputs
 
-The input media used by the user to provide information to the system will be text files. The user wants to provide their research paper(s). The system requires this input to be in the LaTex/BibTex formmat, which is commonly used in the research community. This means that, though a research paper may be PDF or Word document, it will not be an accepted input. 
+The input media used by the user to provide information to the system will be text files. The user will provide their research paper(s) and the system requires this input to be in the LaTex/BibTex format This format is commonly used in the research community. This means that if a research paper is a PDF or Word Document, it will not be and accepted input. 
 
-There are several inputs the system may expect within this LaTex/BibTex limitation. The first, as one might expect, is the complete research paper. The second is a LaTex file that pairs 1:1 with that research paper, but is shorter in length and contains only information directly relevent to the Citation Graph project. The term "reduced" paper has been coined for this input. It will have a naming convention of LastNameYear, for example, Liu2008.tex. Expected attributes for the reduced LaTex file include:
+There are several inputs the system may expect within this LaTex/BibTex limitation. The first, as one might expect, is the complete research paper. The second is a LaTex file that pairs 1:1 with that research paper, but is shorter in length and contains only information directly relevant to the Citation Graph Project. The term "reduced" paper has been coined for this input. It will have a naming convention of LastNameYear (i.e. Liu2008.tex.) and the expected attributes for the reduced LaTex file include:
 
 * Title/author/affiliation
 * Abstract
@@ -150,7 +150,7 @@ Another input is a BibTex file called all.bib. The relationship between the all.
 
 ### 3.2 Outputs
 
-Because of the way the system is designed, there will be many "outputs" throughout the system as modules pass and process data between each other. These will be described in more detail in section 4.1. In terms of output that the user will be able to see and interact with, there will be a graphical representation of each paper depends or references one another. Each node of said graph will display information about that specific paper such as titles, authors, publication date, etc. The nodes will also be editable in order for the user to add more information or correct inaccurate information.
+Because of the way the system is designed, there will be many "outputs" throughout the system as modules pass and process data between each other. These will be described in more detail in section 4.1. In terms of output that the user will be able to see and interact with, there will be a graphical representation of what each paper depends on and what references one another. Each node of the graph will display information about that specific paper such as titles, authors, publication date, etc. The nodes will also be editable in order for the user to add more information or correct inaccurate information.
 
 ## ***4. Detailed Design***
 
@@ -162,27 +162,27 @@ The system is split up into modules, each with its own specific atomic purpose, 
 
 #### 4.1.1 The LaTeX and BibTeX Parsers
 
-These are included in the same section because they are treated as one module by the other modules in the system i.e. they will both receive the same input and contribute to the same output which will be used by subsequent modules. 
+These are included in the same section because they are treated as one module by the other modules in the system. This means that they will both receive the same input and contribute to the same output which will be used by subsequent modules. 
 
-The LaTeX parser is responsible for analyzing the paper input by the user (in LaTeX form, of course) and extracting sections which we (the development team, as well as the customer and product owner) have deemed to be important, such as the paper title, author names, abstract, citations/references, etc.
+The LaTeX parser is responsible for analyzing the paper input by the user (in LaTeX form) and extracting sections which the development team, customer and product owner have deemed to be important. Examples include the paper title, author names, abstract, citations/references, etc.
 
-The BibTeX parser operates similarly with the main difference being that it will only process the paper citations since they will be provided by the user in a different format (BibTeX). From these citations similar information will also be extracted and stored as necessary with the paper ID, title, and authors being among the most important pieces of information.
+The BibTeX parser operates similarly with the main difference being that it will only process the paper citations. This is becausethey will be provided by the user in a different format, the BibTeX form. From these citations similar information will also be extracted and stored as necessary with the paper ID, title, and authors being among the most important pieces of information.
 
-The last step of this module is to convert all this data into a C-like function representation, which will be assembled and run through Doxygen to do some of the heavy lifting of graph and documentation generation that will be used as output to the user.
+The last step of this module is to convert all this data into a C-like function representation, which will be assembled and run through Doxygen to do a major amount of graph and documentation generation which will be used as output to the user.
 
 #### 4.1.2 The Doxygen Module
 
-This part is relatively simple. The C-like functions that were generated by the parsers are assembled such that they can be run through the Doxygen program to automatically generate the graph and documentation that will be displayed to the user and on the front-end. There are configuration files that Doxygen requires in order to run correctly on a set of input files, so these will be automatically generated and maintained as necessary to conform to the needs of the system/project.
+The C-like functions that were generated by the parsers are assembled so that they can be run through the Doxygen program to automatically generate the graph and documentation. This will be displayed to the user on the front-end. There are configuration files that Doxygen requires in order to run correctly on a set of input files, so these will be automatically generated and maintained as necessary to conform to the needs of the system/project.
 
 #### 4.1.3 The Database Module
 
-To improve the responsiveness of the system, a database module is necessary to store preprocessed information and serve it on demand to the user or to front-end system components as necessary.
+To improve the responsiveness of the system, a database module is necessary to store preprocessed information and serve it on demand to the user and/or to the front-end system components as necessary.
 
-This module will start as a simple system that reads and writes ASCII data to files as needed throughout normal use, but will become more sophisticated as the system develops and becomes more polished.
+This module will start as a simple system that reads and writes ASCII data to files as needed throughout normal use, but will become more sophisticated as the system develops.
 
 #### 4.1.4 The Server Module
 
-This system is primarily a web application and so, necessarily, includes a server to broker connections and requests for data from the user and front-end components. Most of this will be managed for us by Flask, so all that needs to be done is set up endpoints and their responses.
+This system is primarily a web application and includes a server to broker connections and requests for data from the user and front-end components. Most of this will be managed by Flask, so all that needs to be done is to set up endpoints and their responses.
 
 The server will also be responsible for the initialization of other modules upon startup, such as the database and possibly Doxygen depending on how the configuration files are set up.
 
@@ -198,12 +198,12 @@ This section will examine the external systems that will interact with the Citat
 
 ### 5.1 Interface Architecture
 
-At the current phase of the design, the only systems that will be able to interact with the system are web browsers and other programs that can make individual API calls (like curl). To make it easy to communicate with the browser, HTML, CSS, and JavaScript will be used to style the front-end and interact with the other system components. HTML and CSS will be used to provide a GUI for the user and JavaScript will be used to make client-side requests to the server operating in the "back-end".
+At the current phase of the design, the only systems that will be able to interact with the system are web browsers and other programs that can make individual API calls (like Curl). To make it easy to communicate with the browser, HTML, CSS, and JavaScript will be used to style the front-end and interact with the other system components. HTML and CSS will be used to provide a GUI for the user and JavaScript will be used to make client-side requests to the server operating in the "back-end".
 
 ### 5.2 Interface Detailed Design
 
-The API endpoints have not yet been fully detailed. Not many are planned for use as of sprint 1. As the system becomes more fully developed the API documentation will be added here as well as in the README and/or other wikis.
+The API endpoints have not yet been fully detailed. Not many are planned for use as of Sprint 1. As the system becomes more fully developed, the API documentation will be added here as well as in the README and/or other wikis.
 
 ## ***6. System Integrity Controls***
 
-In any important information should be a security program to save it from loss or steal or even from changing the information. there are specific things that the user has to access the information. also, the information will not be given to anyone except those who want to add or change something specific. The security in this program is similar to a username and password. Therefore, to gets these kinds of information will be so hard and not easy. Also, any changing or adding will be on the information will be marked, including time and date. In this case, the user will know if there is something wrong. In the conclusion, we will be covering all the gaps that maybe someone will get into it and there are more questions about security that will shows if they try to do something. 
+There will be a security program to save the system from loss, theft, or falsely changing information. Only those who have permission will be allowed access to the information in this system. This will be done through something similar to requiring a username and password. This will make access to this information more difficult. Any changes or additions to the information will be documented by time, date, and user. As the project develops, the Development Team will be adding any necessary security functions to ensure the protection of information for the project. 
