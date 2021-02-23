@@ -42,11 +42,12 @@
     * Still need to document findings on this
     * Need to do a compare/contrast with our own project 
 
-### 2/22/2021
+### 2/23/2021
 * SDS is complete
   * Went over the entire document to edit
     * Made lots of edits and rewrote some sections
 * Research paper almost complete
-  * Finished my portion of the paper
-    * Waiting on Sultan's section and then will combine ours into one paper
+  * Finished my portion of the paper 2/22
+    * Received Sultan's on 2/23 and combined ours into one paper
+  * Draft is made, just need to edit
 * Now preparing for Sprint Demo on Thursday
