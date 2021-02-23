@@ -1,5 +1,9 @@
 # Engineering Notebook: Luis Mora
 
+### 2/19/2021 - 2/23/2021
+ * working on automating doxygen graphs from C files
+ * helping Corrina and Aaron with C file generation 
+
 ### 2/18/2021
  * Worked on SDD
 
