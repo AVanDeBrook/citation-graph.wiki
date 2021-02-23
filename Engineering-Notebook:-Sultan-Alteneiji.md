@@ -34,3 +34,11 @@
   * There too many but we got the one that similar to our project.
   * We are not done yet because we have to compare it to our project.
   * Here is the website that I found: https://citation-graph.readthedocs.io/en/latest/
+### 2/22/2021
+* Worked on the citation graph paper with Samantha.
+  * We agreed to write the same format for the paper.
+  * We will compare it to our project in the next meeting.
+### 2/23/2021 
+* Get more information about the Sprint Demo.
+  *prepare for the next meeting on Thursday.
+* Clean up some issues in the citation graph.
