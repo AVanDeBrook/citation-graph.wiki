@@ -40,5 +40,5 @@
   * We will compare it to our project in the next meeting.
 ### 2/23/2021 
 * Get more information about the Sprint Demo.
-  *prepare for the next meeting on Thursday.
+  * prepare for the next meeting on Thursday.
 * Clean up some issues in the citation graph.
