@@ -1,5 +1,23 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 2/23/2021
+* Left the new LaTeXML parser idea alone, sounds like Aaron figured his out
+* Started a new branch for BibTex to C parser story
+   * Pulled Aaron's branch in
+   * Fixed folder structure to match what Liu wanted (common, graph, paper)
+   * Reviewed and all of the existing code to see where we're at
+* Got stuck on what the C functions we're building from the BibTex are supposed to look like. Decided it would be best to manually make a C file and use Doxygen to generate HTML I can see, then model the BibTex to C code after that.
+   * Learning how to run Doxygen commands in a script in our project. This is encroaching on Luis' story, so I'll probably work on that with him.
+
+### 2/22/2021
+* Aaron said he was having trouble wiht the LaTex parsing, may have to consier a new parser
+* Looked up alternatives to the LaTex parser Aaron was using, found LaTeXML
+   * Used LaTeXML to covert reduced papers from LaTex to HTML, XML to see if the information would be usable
+      * HTML, to the human eye, looked more usable
+   * Looked up ways to use the tags in HTML or XML to get the data inside. Example: tag
+      * Found an HTML parser that does this, but needs some hanlding
+      * I'm aware that XML files are often used for configuration so there has to be an easy way to get the values out of that, I think I might just be missing some understanding of 
+
 ### 2/18/2021
 * Added to Initial Design wiki.
    * Added notes from an old meeting with Liu.
