@@ -42,3 +42,4 @@
 * Get more information about the Sprint Demo.
   * prepare for the next meeting on Thursday.
 * Clean up some issues in the citation graph.
+  * Get some feedback from Samantha.
