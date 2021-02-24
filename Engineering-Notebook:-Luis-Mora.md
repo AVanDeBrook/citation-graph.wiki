@@ -1,5 +1,9 @@
 # Engineering Notebook: Luis Mora
 
+### 2/24/2021
+ * worked on Doxyfile to produce HTML 
+ * dot is needed as well for the project.
+
 ### 2/19/2021 - 2/23/2021
  * working on automating doxygen graphs from C files
     * make sure that you run the main.py from the citation-graph directory
