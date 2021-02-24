@@ -4,7 +4,7 @@
 * Worked on the BibTex to C parser
    * Got it to create strings modeled after the manually created c file mock up made yesterday
    * Got it to write those strings to a c file
-   * See code for details, too lazy to write it here
+   * See code for details
 * Created slide deck template for demo, handed off to Sam
 
 ### 2/23/2021
