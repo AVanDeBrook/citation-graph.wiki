@@ -1,6 +1,12 @@
 # Engineering Notebook: Corrina Del Greco
 
 ### 2/24/2021
+* Worked on the BibTex to C parser
+   * Got it to create strings modeled after the manually created c file mock up made yesterday
+   * Got it to write those strings to a c file
+* Created slide deck template for demo, handed off to Sam
+
+### 2/23/2021
 * Set up doxygen (note: following instructions apply to Windows)
    * Download doxygen-1.9.1-setup.exe from https://www.doxygen.nl/download.html and run it
    * I attempted to run doxygen commands in a command line but it didn't work at first
@@ -27,8 +33,9 @@
          * You have to edit the config to set the input file (INPUT = ) and where you want your output (OUTPUT_LOCATION or something like that)
             * Luis knows more about the config file than me, ask him
 * Worked with Luis to show him all of this^ turns out he knew most of it
+* Manually created a C file in the form we might want, ran Doxygen to see HTML, discussed with group
 
-### 2/23/2021
+### 2/22/2021
 * Left the new LaTeXML parser idea alone, sounds like Aaron figured his out
 * Started a new branch for BibTex to C parser story
    * Pulled Aaron's branch in
