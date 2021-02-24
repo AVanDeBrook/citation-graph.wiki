@@ -1,5 +1,33 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 2/24/2021
+* Set up doxygen (note: following instructions apply to Windows)
+   * Download doxygen-1.9.1-setup.exe from https://www.doxygen.nl/download.html and run it
+   * I attempted to run doxygen commands in a command line but it didn't work at first
+      * You can run doxygen commands, but only if you're in the directory C:\Program Files\doxygen\bin where doxygen.exe is located
+         * Open command prompt by typing cmd in the windows search bar
+         * Move to the directory by typing command cd C:\Program Files\doxygen\bin
+         * Check if you can use doxygen by typing command doxygen -v (will print version number if you're good)
+      * To use doxygen from any directory, you need to add it to your system path
+         * Open environment variables by typing environment variables in the windows search bar
+         * Click Environment Variables... > path (under user variables) > edit > new
+         * type C:\Program Files\doxygen\bin
+   * Then I attempted to run a command through python and it didn't work at first
+      * To do so, you need to add it to your system variables, not just your user variables
+         * Same thing as before, but select path unser system variables
+* Run doxygen in a .py script in our project
+   * import os
+   * os.system("command")
+   * commands needed:
+      * doxygen -g filename
+         * Creates a config
+         * If you don't put a filename, it's auto Doxyfile
+      * doxygen filename
+         * Runs config file and generates HTML
+         * You have to edit the config to set the input file (INPUT = ) and where you want your output (OUTPUT_LOCATION or something like that)
+            * Luis knows more about the config file than me, ask him
+* Worked with Luis to show him all of this^ turns out he knew most of it
+
 ### 2/23/2021
 * Left the new LaTeXML parser idea alone, sounds like Aaron figured his out
 * Started a new branch for BibTex to C parser story
