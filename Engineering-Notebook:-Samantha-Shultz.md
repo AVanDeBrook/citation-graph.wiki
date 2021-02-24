@@ -51,3 +51,15 @@
     * Received Sultan's on 2/23 and combined ours into one paper
   * Draft is made, just need to edit
 * Now preparing for Sprint Demo on Thursday
+
+### 2/25/2021
+* Research paper is complete
+  * Added paper into the Wiki folder on Github
+* All documents are up-to-date
+* Worked on Sprint Demo
+  * Split up with team who will be talking about which points
+  * Working with team to create a video 
+* Need to fill out peer evals when they become ready
+* Now that this sprint is over, we can refine our Product Backlog and move things into the Sprint Backlog
+  * Need to assign tasks for new sprint and created a plan of what we want to get accomplished
+  
