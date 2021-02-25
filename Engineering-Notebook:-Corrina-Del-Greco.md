@@ -1,5 +1,8 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 2/25/2021
+* Met with team to go over presentation and practice
+
 ### 2/24/2021
 * Worked on the BibTex to C parser
    * Got it to create strings modeled after the manually created c file mock up made yesterday
