@@ -6,6 +6,9 @@
 ### 2/24/2021
  * worked on Doxyfile to produce HTML 
    * got the HTML all nice and pretty 
+      * added a logo
+      * added timestamp
+      * added call graphs
    * will later review design issues -- how many levels deep do we want to see the info
  * dot is needed as well for the project.
 
