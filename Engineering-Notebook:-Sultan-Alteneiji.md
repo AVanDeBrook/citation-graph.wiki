@@ -43,3 +43,9 @@
   * prepare for the next meeting on Thursday.
 * Clean up some issues in the citation graph.
   * Get some feedback from Samantha.
+### 2/25/2021
+* We worked on the presentation for Sprint 1.
+  * I will talk about the Documentation.
+  * Prepare for the presentation. 
+ 
+ 
