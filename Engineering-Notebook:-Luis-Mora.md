@@ -1,7 +1,11 @@
 # Engineering Notebook: Luis Mora
 
+### 2/25/2021
+ * Finished Demo
+
 ### 2/24/2021
  * worked on Doxyfile to produce HTML 
+   * got the HTML all nice and pretty 
  * dot is needed as well for the project.
 
 ### 2/19/2021 - 2/23/2021
