@@ -6,9 +6,11 @@
 ### 2/24/2021
  * worked on Doxyfile to produce HTML 
    * got the HTML all nice and pretty 
-      * added a logo
+      * added a logo -- resized it too
       * added timestamp
       * added call graphs
+      * changed color palette 
+      * went with tabs instead of a sidebar for the index
    * will later review design issues -- how many levels deep do we want to see the info
  * dot is needed as well for the project.
 
