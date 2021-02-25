@@ -44,8 +44,8 @@
 * Clean up some issues in the citation graph.
   * Get some feedback from Samantha.
 ### 2/25/2021
-* We worked on the presentation for Sprint 1.
+* We worked on the presentation for Sprint Demo.
   * I will talk about the Documentation.
   * Prepare for the presentation. 
- 
+
  
