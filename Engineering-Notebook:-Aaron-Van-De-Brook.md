@@ -1,5 +1,9 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 2/22
+* Finished the LaTeX parser (with the exception of the index terms). Grabs the abstract, citations, bibliographies, etc. from a LaTeX paper.
+* Skipped flask and opted for just opening the generated doxygen html from a python script.
+
 ### 2/18
 * Refining/creating code to grab important sections from the paper (have the abstract working so far, working on citations/contributions next).
 * Started on manually generated graphs. Using example papers first to keep things simple and then expanding from there.
