@@ -47,5 +47,7 @@
 * We worked on the presentation for Sprint Demo.
   * I will talk about the Documentation.
   * Prepare for the presentation. 
-
+### 3/2/2021
+* Sprint 2 Started
+  * Assigned to do some tasks.
  
