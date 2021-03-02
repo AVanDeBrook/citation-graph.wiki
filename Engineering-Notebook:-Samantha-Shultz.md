@@ -62,4 +62,11 @@
 * Need to fill out peer evals when they become ready
 * Now that this sprint is over, we can refine our Product Backlog and move things into the Sprint Backlog
   * Need to assign tasks for new sprint and created a plan of what we want to get accomplished
+
+### 3/2/2021
+* Created and finalized story cards
+  * Assigned tasks to team members
+* Once we get feedback from Product Owner and the Costumer we can:
+  * Update SRS
+  * Update SDS
   
