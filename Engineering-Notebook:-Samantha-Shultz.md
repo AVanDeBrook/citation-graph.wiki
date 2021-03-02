@@ -64,6 +64,7 @@
   * Need to assign tasks for new sprint and created a plan of what we want to get accomplished
 
 ### 3/2/2021
+* Sprint 2 Kickoff
 * Created and finalized story cards
   * Assigned tasks to team members
 * Once we get feedback from Product Owner and the Costumer we can:
