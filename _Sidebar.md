@@ -12,3 +12,4 @@
    * [Initial Design](https://github.com/AVanDeBrook/citation-graph/wiki/Initial-Design)
 * Guides
    * [Project Workflow with Git](https://github.com/AVanDeBrook/citation-graph/wiki/Project-Workflow-with-Git)
+* [Links & Resources](https://github.com/AVanDeBrook/citation-graph/wiki/Useful-Resources)
