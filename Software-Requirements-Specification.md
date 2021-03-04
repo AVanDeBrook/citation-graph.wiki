@@ -95,7 +95,7 @@ System Dependencies:
 | Dependency | FR1, IR1. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | A paper in an invalid format (e.g. docx, pdf, etc.) will be input and the program will inform/notify the user of its failure to analyze the document. |
+| Evaluation Method | A paper in an invalid format (e.g. docx, pdf, etc.) will be input and the system will inform/notify the user of its failure to analyze the document. |
 | Revision History | Created version 1.0. |
 
 | No. | FR3 |
@@ -135,30 +135,30 @@ System Dependencies:
 | Dependency | FR. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | Affirm that an attribute created after the paper was initially provided the program is present upon its input by the user. Also, ensure that this new attribute is persistent upon reloading the program or refreshing the web page. |
+| Evaluation Method | Affirm that an attribute created after the paper was initially provided the system is present upon its input by the user. Also, ensure that this new attribute is persistent upon reloading the system or refreshing the web page. |
 | Revision History | Created version 1.0. |
 
 #### 3.2 Interface Requirements
 
 | No. | IR1 |
 | --- | --- |
-| Statement | The program shall accept files in LaTeX format with a '.tex' file extension. |
+| Statement | The system shall accept files in LaTeX format with a '.tex' file extension. |
 | Source | Development team. |
 | Dependency | FR1, FR2. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | A file with an extension other than .tex or .bib inputted will cause a notification of failure. |
-| Revision History | Created: v1.0. |
+| Evaluation Method | A .tex file is accepted. |
+| Revision History | Created: v1.0, Evaluation Method edited: v2.0. |
 
 | No. | IR2 |
 | --- | --- |
-| Statement | The program shall accept files in BibTex format with a '.bib' file extension. |
+| Statement | The system shall accept files in BibTex format with a '.bib' file extension. |
 | Source | Development team. |
 | Dependency | FR1, FR2. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | A file with an extension other than .tex or .bib inputted will cause a notification of failure. |
-| Revision History | Created: v1.0. |
+| Evaluation Method | A .bib file is accepted. |
+| Revision History | Created: v1.0, Evaluation Method edited: v2.0. |
 
 | No. | IR3 |
 | --- | --- |
@@ -192,7 +192,7 @@ System Dependencies:
 
 | No. | IR6 |
 | --- | --- |
-| Statement | Paper attributes shall be primarily ASCII characters in the UTF-8 encoding format. Any special unicode characters shall either be rejected by the program or not be expected to convert or display properly. |
+| Statement | Paper attributes shall be primarily ASCII characters in the UTF-8 encoding format. Any special unicode characters shall either be rejected by the system or not be expected to convert or display properly. |
 | Source | Development team. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -200,11 +200,21 @@ System Dependencies:
 | Evaluation Method | An attempt to add an attribute with a special symbol fails, resulting in some kind of notification to the user. |
 | Revision History | Created version 1.0. |
 
+| No. | IR7 |
+| --- | --- |
+| Statement | The system shall notify the user of failure if an improper file is imported. |
+| Source | Development team. |
+| Dependency | FR1, FR2, IR2. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | A file with an extension other than .tex or .bib inputted will cause a notification of failure. |
+| Revision History | Created: v2.0. |
+
 #### 3.3 Physical Environment Requirements
 
 | No. | PER1 |
 | --- | --- |
-| Statement | The software shall be accessible through a web browser. |
+| Statement | The system shall be accessible through a web browser. |
 | Source | The development team. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -214,7 +224,7 @@ System Dependencies:
 
 | No. | PER2 |
 | --- | --- |
-| Statement | The software shall not depend on which operating system is used. |
+| Statement | The system shall not depend on which operating system is used. |
 | Source | The development team. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -322,7 +332,7 @@ System Dependencies:
 
 | No. | RR1 |
 | --- | --- |
-| Statement | The software shall rely on Doxygen as a resource. |
+| Statement | The system shall rely on Doxygen as a resource. |
 | Source | The customer. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -332,11 +342,38 @@ System Dependencies:
 
 #### 3.8 Security Requirements
 
-To be determined in SRS Version 2.0
+| No. | SR1 |
+| --- | --- |
+| Statement | The server shall sanitize user input. |
+| Source | Development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | Input a query and ensure malicious strings are not executed on the server. |
+| Revision History | Created: v2.0. |
+
+| No. | SR2 |
+| --- | --- |
+| Statement | The JavaScript files shall not contain sensitive information. |
+| Source | Development team. |
+| Dependency | None. |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method | Viewing the program from the user perspective, ensure there is no sensitive information displayed. |
+| Revision History | Created: v2.0. |
 
 #### 3.9 Quality Assurance Requirements
 
-To be determined in SRS Version 2.0
+| No. | QA1 |
+| --- | --- |
+| Statement |  |
+| Source | Development team. |
+| Dependency | . |
+| Conflicts | None. |
+| Supporting Material | None. |
+| Evaluation Method |  |
+| Revision History | Created: v2.0. |
+
 
 ### Section 4: Supporting Material
 * 
