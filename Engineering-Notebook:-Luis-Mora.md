@@ -1,5 +1,12 @@
 # Engineering Notebook: Luis Mora
 
+### 3/4/2021
+  * reviewed and updated SRS
+
+### 2/26/2021 - 3/4/2021 
+  * brushing up on HTML
+  * looking through documentation to change keywords in our project (code wise)
+
 ### 2/25/2021
  * Finished Demo
 
