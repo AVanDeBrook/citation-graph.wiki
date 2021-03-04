@@ -1,0 +1,10 @@
+## HTML
+* [MDN HTML Documentation/Tutorials](https://developer.mozilla.org/en-US/docs/Web/HTML)
+* [W3 Schools](https://www.w3schools.com/html/default.asp)
+* [Microsoft Docs](https://docs.microsoft.com/en-us/cpp/mfc/html-basics?view=msvc-160)
+* [DevDocs w/ Specific Tutorials for Forms and Tables](https://devdocs.io/html/)
+## CSS
+* [MDN CSS Doucmentation/Tutorials](https://developer.mozilla.org/en-US/docs/Web/CSS)
+* [DevDocs](https://devdocs.io/css/)
+## Other
+* [CodePen - Small Web-based projects along with a web and code viewer](https://codepen.io/)
