@@ -66,7 +66,7 @@ System Dependencies:
   * People who want to easily see related papers
 
 #### Use Case Diagram
-![Use Case Diagram](https://github.com/AVanDeBrook/citation-graph/blob/main/wiki/UseCaseDiagramV2.png)
+![Use Case Diagram](https://github.com/AVanDeBrook/citation-graph/blob/main/wiki/UseCaseDiagramV2.PNG)
 #### Use Case Descriptions
 * Use Case 1, Input LaTex/BibTex File: The User provides their research paper(s) in a .tex/.bib format. The LaTex file can be the full paper or a "reduced" paper (only includes paper attributes that the System will be using). The System saves these in its folder structure.
 * Use Case 2, Create C File: The files provided by the User are not in a format usable by Doxygen to generate the graph, so the System converts them to a C file. The C file does not contain functional code, its purpose is to be interpretable by Doxygen for Use Case 3. This Use Case is included in the generation of the graph.
