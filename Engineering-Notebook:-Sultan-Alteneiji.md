@@ -54,4 +54,5 @@
 ### 3/4/2021
 * Update The SRS V2
   * Worked on the comments.
-* 
+* Corina Helps Us understanding HTML, CSS, and JS.
+  * We have a clear idea of how is this working.
