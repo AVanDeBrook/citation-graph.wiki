@@ -6,5 +6,9 @@
 ## CSS
 * [MDN CSS Doucmentation/Tutorials](https://developer.mozilla.org/en-US/docs/Web/CSS)
 * [DevDocs](https://devdocs.io/css/)
+## Python (v3.x)
+* [Python 3.9.2 Docs](https://docs.python.org/3/index.html)
+## Flask
+* [Official Flask Docs](https://flask.palletsprojects.com/en/1.1.x/)
 ## Other
 * [CodePen - Small Web-based projects along with a web and code viewer](https://codepen.io/)
