@@ -1,5 +1,13 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 3/4
+* Got a basic server started with flask, serves placeholder pages at the moment, but these can be easily replaced/added when the front-end starts to come together
+  * The index (home page), and 404 page are the only endpoints working at the moment
+* Assembled a list resources and documentation for HTML, CSS, Python, and Flask (will update these more as we incorporate more things)
+
+### 3/2
+* Created and assigned tasks for sprint 2, started looking into flask as a means of setting up a back-end server for the system
+
 ### 2/22
 * Finished the LaTeX parser (with the exception of the index terms). Grabs the abstract, citations, bibliographies, etc. from a LaTeX paper.
 * Skipped flask and opted for just opening the generated doxygen html from a python script.
@@ -25,15 +33,3 @@
 
 ### 1/28
 * Met with team in person to discuss initial design
-
-### 1/27
-* Attempted to meet, rescheduled for 1/28/2020
-
-### 1/26
-* Met with Liu to discuss ideas
-
-### 1/25
-* Met with team to write project ideas
-
-### 1/21
-* Team met with Liu, Liu proposed project idea
