@@ -50,4 +50,8 @@
 ### 3/2/2021
 * Sprint 2 Started
   * Assigned to do some tasks.
- 
+ * Prepare for the next meeting to do the SRS V2.
+### 3/4/2021
+* Update The SRS V2
+  * Worked on the comments.
+* 
