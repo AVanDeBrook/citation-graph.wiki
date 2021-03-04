@@ -2,6 +2,7 @@
 
 ### 3/4/2021
   * reviewed and updated SRS
+  * attented Corrina's HTML/CSS/JS crash course
 
 ### 2/26/2021 - 3/4/2021 
   * brushing up on HTML
