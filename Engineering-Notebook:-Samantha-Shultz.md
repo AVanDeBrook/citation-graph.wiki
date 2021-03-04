@@ -70,4 +70,17 @@
 * Once we get feedback from Product Owner and the Costumer we can:
   * Update SRS
   * Update SDS
+
+### 3/4/2021
+* Updated SRS
+  * Went off of David's comments
+  * Had to add more requirements that we said we would do this sprint
+* Got together with the team and we went over HTML/CSS/JS 
+  * Need to draw out website design to present to team
+     * Once done, I can start working on the HTML and CSS 
+     * Working with Luis on this
+  * Useful links for this work:
+     * https://codepen.io/pen/
+     * https://htmlcheatsheet.com/
+     * https://devdocs.io/css/
   
