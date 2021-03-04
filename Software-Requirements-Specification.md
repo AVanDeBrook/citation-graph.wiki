@@ -366,14 +366,14 @@ System Dependencies:
 
 | No. | QA1 |
 | --- | --- |
-| Statement |  |
+| Statement | The server shall inform the user if the server is down. |
 | Source | Development team. |
-| Dependency | . |
+| Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method |  |
+| Evaluation Method | From the user perspective, when the server is down, see if there is a warning. |
 | Revision History | Created: v2.0. |
 
 
 ### Section 4: Supporting Material
-* 
+* This section does not apply to this project because it is a standalone project. 
