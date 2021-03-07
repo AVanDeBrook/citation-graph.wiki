@@ -83,4 +83,10 @@
      * https://codepen.io/pen/
      * https://htmlcheatsheet.com/
      * https://devdocs.io/css/
+
+### 3/9/2021
+* Drew sketches for website design
+  * Sent them to the group to get feedback
+  * Made some changes
+  * Plan to start working on implementing these designs with Luis
   
