@@ -5,6 +5,7 @@
   * looked at her code and see some things I can fix -- will get done later
  3/9
   * currently looking at button layout to make homepage
+  * worked out the buttons -- added functionality -- working on the other webpages while aaron works on endpoints
 ### 3/4/2021
   * reviewed and updated SRS
   * attented Corrina's HTML/CSS/JS crash course
