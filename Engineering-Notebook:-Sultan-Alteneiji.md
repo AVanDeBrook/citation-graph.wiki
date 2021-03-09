@@ -56,3 +56,8 @@
   * Worked on the comments.
 * Corrina Helps Us understanding HTML, CSS, and JS.
   * We have a clear idea of how is this working.
+### 3/9/2021
+* Work on the Test V1
+  * We need to get the requirements done.
+  * The due date for the 11th Thursday.
+
