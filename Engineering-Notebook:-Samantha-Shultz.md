@@ -89,4 +89,9 @@
   * Sent them to the group to get feedback
   * Made some changes
   * Plan to start working on implementing these designs with Luis
+* Started work on HTML/CSS and pushed some code
+  * Struggled a little bit connecting the HTML and CSS that Luis is going to look at
+  * Designed a potential logo and was able to get some basic design on the website
+* Need to look at working on Test Plan V1
+  * Due Thursday 3/11/2021
   
