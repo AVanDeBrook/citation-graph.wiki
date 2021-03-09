@@ -20,7 +20,7 @@
       * ```<ul>``` unordered list contains ```<li>``` list items
          * ```<ol>``` ordered list gives you numbers instead of bullet points
       * ```<input>``` is a text field
-      * ```<div>``` used to group stuff, Aaron said to avoid them and use ones like ```<header>``` or ```<section>```
+      * ```<div>``` doesn't show up, it's just used to group things. Aaron said to avoid them and use more descriptive ones like ```<header>``` or ```<section>```
       * Stacks top to bottom, CSS is needed to make it go any other way (what it looks like)
    * CSS
       * "what it looks like" used to style the HTML content
