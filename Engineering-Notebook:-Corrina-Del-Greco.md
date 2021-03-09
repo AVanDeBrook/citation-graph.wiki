@@ -13,11 +13,11 @@
       * "what it is" the content itself, not any styling
       * In VScode, in your HTML file, type ```!``` and hit enter and it'll give you the header
       * Tags
-         * start tag looks like <tag>, end tag looks like </tag>
+         * start tag looks like ```<tag>```, end tag looks like ```</tag>```
          * attributes (is that what they're called? idk) can go in the start tag
             * like ```<h1 id="my-heading-id" class="my-heading-class">This is my heading</h1>```
       * ```<h1>``` headings, goes up to h5
-      * ```<ul>``` unordered list contains <li> list items
+      * ```<ul>``` unordered list contains ```<li>``` list items
          * ```<ol>``` ordered list gives you numbers instead of bullet points
       * ```<input>``` is a text field
       * ```<div>``` used to group stuff, Aaron said to avoid them and use ones like ```<header>``` or ```<section>```
