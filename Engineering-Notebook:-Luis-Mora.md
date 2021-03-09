@@ -1,5 +1,9 @@
 # Engineering Notebook: Luis Mora
 
+### 3/5/2021 - 3/9/2021
+  * reviewed Sam's plan for the site
+  * looked at her code and see some things I can fix -- will get done later 3/9
+
 ### 3/4/2021
   * reviewed and updated SRS
   * attented Corrina's HTML/CSS/JS crash course
