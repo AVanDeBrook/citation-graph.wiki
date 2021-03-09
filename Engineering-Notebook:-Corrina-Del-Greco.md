@@ -1,5 +1,8 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 3/9/2021
+* Starting work on adding to parsers
+
 ### 2/25/2021
 * Met with team to go over presentation and practice
 
