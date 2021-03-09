@@ -15,7 +15,7 @@
       * Tags
          * start tag looks like <tag>, end tag looks like </tag>
          * attributes (is that what they're called? idk) can go in the start tag
-            * like <h1 id="my-heading-id" class="my-heading-class">This is my heading</h1>
+            * like ```<h1 id="my-heading-id" class="my-heading-class">This is my heading</h1>```
       * <h1> headings, goes up to h5
       * <ul> unordered list contains <li> list items
          * <ol> ordered list gives you numbers instead of bullet points
