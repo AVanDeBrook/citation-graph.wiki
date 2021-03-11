@@ -70,8 +70,6 @@ The execution plan will detail the test cases to be executed. The Execution plan
 
 ### 5. Traceability Matrix & Defect Tracking
 #### 5.1 Traceability Matrix
-List of requirement, corresponding test cases
-
 | Requirement | Test Case |
 | ----------- | --------- |
 | FR1 | 1, 2 |
