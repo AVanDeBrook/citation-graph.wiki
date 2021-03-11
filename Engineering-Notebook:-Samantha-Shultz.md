@@ -101,5 +101,5 @@
   * Reviewed his changes, and am still working on more design, plan to push more code by tonight
   * Need to finish up the design so that we can start implementing the back end work into the front end
 * Test Plan V1 due today
-  * Worked and completed it with the team
+  
   
