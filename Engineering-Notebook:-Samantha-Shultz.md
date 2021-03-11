@@ -94,4 +94,12 @@
   * Designed a potential logo and was able to get some basic design on the website
 * Need to look at working on Test Plan V1
   * Due Thursday 3/11/2021
+
+### 3/11/2021
+* More HTML/CSS
+  * Luis worked on the code I sent him, and he sent it back
+  * Reviewed his changes, and am still working on more design, plan to push more code by tonight
+  * Need to finish up the design so that we can start implementing the back end work into the front end
+* Test Plan V1 due today
+  * Worked and completed it with the team
   
