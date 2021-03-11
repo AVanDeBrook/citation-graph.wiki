@@ -1,11 +1,18 @@
 # Engineering Notebook: Luis Mora
 
+### 3/10/2021
+  * talked with Sam about adding a background to the home page -- worked on trying to get that working
+  * showed the team the home page which is coming together nicely and the skeleton for the other pages
+      * aaron has confirmed that he will help with some of the pages as it is tied to the server (endpoints to serve data from the backend)
+      * Sam and I have continued to work on the webpages in general (slowly but surely)
+
 ### 3/5/2021 - 3/9/2021
   * reviewed Sam's plan for the site
   * looked at her code and see some things I can fix -- will get done later
  3/9
   * currently looking at button layout to make homepage
   * worked out the buttons -- added functionality -- working on the other webpages while aaron works on endpoints
+
 ### 3/4/2021
   * reviewed and updated SRS
   * attented Corrina's HTML/CSS/JS crash course
