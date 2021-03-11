@@ -1,12 +1,11 @@
-# Test Plan
-## Citation Graph - CS491 - Spring 2021
+# Test Plan for Citation Graph
 
-***Team Members:***
-* **Aaron Van De Brook**
-* **Corrina Del Greco**
-* **Luis Mora**
-* **Samantha Shultz**
-* **Sultan Alteneiji**
+### Team Members:
+* Aaron Van De Brook
+* Corrina Del Greco
+* Luis Mora
+* Samantha Shultz
+* Sultan Alteneiji
 
 | Version/Author      | Date |
 |    :----:   |    :----:   |
@@ -14,7 +13,7 @@
 
 ### 1. Introduction
 #### 1.1 Purpose
-This document is a test plan for <Project Name> System Testing, produced by the System Testing team.  It describes the testing strategy and approach to testing the team will use to verify that the application meets the established requirements of the business prior to release.
+This document is a test plan for Citation Graph System Testing, produced by the Scrum team, doubling as the System Testing team.  It describes the testing strategy and approach to testing the team will use to verify that the application meets the established requirements of the business prior to release.
 #### 1.2 Objectives
 
 * Meets the requirements, specifications and the Business rules.
@@ -22,7 +21,10 @@ This document is a test plan for <Project Name> System Testing, produced by the 
 * Satisfies the Entrance Criteria for User Acceptance Testing.
 
 ### 2. Functional Scope
-The Modules in the scope of testing for the  <Project Name> System Testing are mentioned in the document attached in the following path :
+The Modules in the scope of testing for the Citation Graph System Testing are mentioned in the document attached in the following path:
+* LaTex Parser
+* LaTex Parser
+
 
 ### 3. Overall Strategy and Approach
 #### 3.1 Testing Strategy
