@@ -1,5 +1,20 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 3/11/2021
+* Work on BibTex parser
+   * Handled 8 more attributes
+      * Initially only ID, title, year, and author were handled
+      * I found the rest by looking at the all.bib, I think I got them all but it wasn't a foolproof plan, might've missed one somewhere
+   * Since now there's 12 attributes, I didn't want a method for each, I abstracted what I could
+   * Also, I modified it to use hardcoded strings as little as possible, constants when I had to
+      * It's good practice. Otherwise it's prone to errors, more opportunities for typos or missing something, or strings that should be the same might not match up. If you make it a constant at the top of the class, you can modify it it one place instead of multiple (and it's easier to find).
+* Seperated out a Writer class
+   * Previously, the BibTex parser was the only thing writing
+   * Soon, output from the LaTex parser with join output from the BibTex parser, so I seperated the writing out of the BibTex and into it's own file (Writer.py) so that it'll be a place for the two parsers to merge and write.
+* Worked on Test Plan
+   * Wrote the first 14 test cases (covering SRS requirements up to UHSR1)
+   * Updated req to test case tracability matrix for those 14
+
 ### 3/9/2021
 * Wrote short guide for 3/4/2021 entry
 * Starting work on adding to parsers
