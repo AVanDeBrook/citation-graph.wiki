@@ -53,6 +53,12 @@ The execution plan will detail the test cases to be executed. The Execution plan
 
 | Module | No. | Test Case Description | Action/Input | Expected Response |
 | ------ | ---- | -------------------- | ------------ | ----------------- |
+|  |  |  |  |  |
+|  |  | Input LaTex file | Input .tex file | File is accepted |
+|  |  | Input BibTex file | Input .bib file | File is accepted |
+|  |  | Input other file | Input file that is not .tex or .bib (like .txt) | Error notification appears |
+|  |  |  |  |  |
+|  |  |  |  |  |
 
 
 ### 5. Traceability Matrix & Defect Tracking
