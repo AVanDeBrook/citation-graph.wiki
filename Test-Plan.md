@@ -23,15 +23,21 @@ This document is a test plan for Citation Graph System Testing, produced by the 
 ### 2. Functional Scope
 The Modules in the scope of testing for the Citation Graph System Testing are mentioned in the document attached in the following path:
 * LaTex Parser
-* LaTex Parser
-
+* BibTex Parser
+* Writer
+* Server side
+* Homepage UI
+* Forms UI
+* Doxygen UI
 
 ### 3. Overall Strategy and Approach
 #### 3.1 Testing Strategy
-<Project Name> System Testing will include testing of all functionalities that are in scope (Refer Functional Scope Section) identified. System testing activities will include the testing of new functionalities, modified functionalities, screen level validations, work flows, functionality access, testing of internal & external interfaces. 
+Citation Graph System Testing will include testing of all functionalities that are in scope (Refer Functional Scope Section) identified. System testing activities will include the testing of new functionalities, modified functionalities, screen level validations, work flows, functionality access, testing of internal & external interfaces. 
 
 #### 3.2 System Testing Entrance Criteria
 In order to start system testing, certain requirement must be met for testing readiness. The readiness can be classified into: 
+* A story card has been implemented
+* The demo criteria is believed by the developer to be complete enough for testing
 
 #### 3.3 Testing Types
 ##### 3.3.1 Usability Testing
@@ -39,8 +45,7 @@ User interface attributes, cosmetic presentation and content will be tested for 
 
 ##### 3.3.2 Functional Testing
 The objective of this test is to ensure that each element of the component meets the functional requirements of the business as outlined in the:
-* Business / Functional Requirements
-* Business rules or conditions
+* Functional Requirements
 * Other functional documents produced during the course of the project i.e. resolution to issues/change requests/feedback
 
 ### 4. Execution Plan 
@@ -48,6 +53,7 @@ The execution plan will detail the test cases to be executed. The Execution plan
 
 | Module | No. | Test Case Description | Action/Input | Expected Response |
 | ------ | ---- | -------------------- | ------------ | ----------------- |
+
 
 ### 5. Traceability Matrix & Defect Tracking
 #### 5.1 Traceability Matrix
