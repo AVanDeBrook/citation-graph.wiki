@@ -10,7 +10,7 @@
       * It's good practice. Otherwise it's prone to errors, more opportunities for typos or missing something, or strings that should be the same might not match up. If you make it a constant at the top of the class, you can modify it it one place instead of multiple (and it's easier to find).
 * Seperated out a Writer class
    * Previously, the BibTex parser was the only thing writing
-   * Soon, output from the LaTex parser with join output from the BibTex parser, so I seperated the writing out of the BibTex and into it's own file (Writer.py) so that it'll be a place for the two parsers to merge and write.
+   * Soon, output from the LaTex parser will join output from the BibTex parser, so I seperated the writing out of the BibTex and into it's own file (Writer.py) so that it'll be a place for the two parsers to merge and write.
 * Worked on Test Plan
    * Wrote the first 14 test cases (covering SRS requirements up to UHSR1)
    * Updated req to test case tracability matrix for those 14
