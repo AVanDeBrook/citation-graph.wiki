@@ -26,9 +26,9 @@ The Modules in the scope of testing for the Citation Graph System Testing are me
 * BibTex Parser
 * Writer
 * Server side
-* Homepage UI
-* Forms UI
-* Doxygen UI
+* Homepage GUI
+* Forms GUI
+* Doxygen GUI
 
 ### 3. Overall Strategy and Approach
 #### 3.1 Testing Strategy
@@ -53,13 +53,20 @@ The execution plan will detail the test cases to be executed. The Execution plan
 
 | Module | No. | Test Case Description | Action/Input | Expected Response |
 | ------ | ---- | -------------------- | ------------ | ----------------- |
-|  |  |  |  |  |
-|  |  | Input LaTex file | Input .tex file | File is accepted |
-|  |  | Input BibTex file | Input .bib file | File is accepted |
-|  |  | Input other file | Input file that is not .tex or .bib (like .txt) | Error notification appears |
-|  |  |  |  |  |
-|  |  |  |  |  |
-
+| LaTex Parser | 1 | Input LaTex file | Input .tex file | File is accepted |
+| BibTex Parser | 2 | Input BibTex file | Input .bib file | File is accepted |
+| LaTex/BibTex Parser | 3 | Input invalid file | Input file that is not .tex or .bib (like .txt or .pdf) | Error notification appears |
+| Doxygen GUI | 4 | View paper titles graphed | Input .tex and .bib files | Nodes are paper names |
+| Doxygen GUI | 5 | View references graphed | Input .tex and .bib files | Connections references between papers |
+| Doxygen GUI | 6 | View paper attributes | Input .tex and .bib files | GUI shows identifier and value (ie. author, Corrina) |
+| Forms GUI | 7 | Add paper attribute | Type paper attribute into UI | Change reflects in UI |
+| Forms GUI | 8 | Modify paper attribute | Type paper attribute into UI | Change reflects in UI |
+| Forms GUI | 9 | Update reference | Change which paper a paper references | Change reflects in UI |
+| Doxygen GUI | 10 | Update paper title | Change paper title attribute | Change reflects in graph UI |
+| Forms GUI | 11 | Enter special character unicode character | Type special character inot UI | Error notification appears |
+| Server side | 12 | Open app in the browser | Open app in the browser | App opens in the browser |
+| All | 13 | Open app on Linux | Open app on Linux | App opens |
+| All | 14 | Open app on Windows | Open app on Windows | App opens |
 
 ### 5. Traceability Matrix & Defect Tracking
 #### 5.1 Traceability Matrix
@@ -67,7 +74,21 @@ List of requirement, corresponding test cases
 
 | Requirement | Test Case |
 | ----------- | --------- |
-
+| FR1 | 1, 2 |
+| FR2 | 3 |
+| FR3 | 4, 5 |
+| FR4 | 6 |
+| FR5 | 6 |
+| FR6 | 7 |
+| IR1 | 1 |
+| IR2 | 2 |
+| IR3 | 8, 10 |
+| IR4 | 9 |
+| IR5 | 8 |
+| IR6 | 10 |
+| IR7 | 3 |
+| PER1 | 12 |
+| PER2 | 13, 14 |
 
 ### 6. Environment
 The System Testing Environment will be used for System Testing.
