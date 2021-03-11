@@ -100,6 +100,7 @@
   * Luis worked on the code I sent him, and he sent it back
   * Reviewed his changes, and am still working on more design, plan to push more code by tonight
   * Need to finish up the design so that we can start implementing the back end work into the front end
+  * https://fonts.google.com/ (for font search)
 * Test Plan V1 due today
   
   
