@@ -1,5 +1,9 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 3/11
+* Refactor endpoint function to use [`@after_this_request`](https://flask.palletsprojects.com/en/1.1.x/api/#flask.after_this_request) function to (hopefully) make the responses faster or at the very least easier to read
+* Searched for fonts and messed around with linking external fonts in HTML documents as well as scripts
+
 ### 3/8
 * Did some testing to make sure stylesheets linked correctly, turns out endpoints need to be set up for _everything_
   * Set up endpoints and error handling for stylesheets, scripts, images, and favicon(s)
