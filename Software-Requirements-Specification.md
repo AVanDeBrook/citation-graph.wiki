@@ -110,7 +110,7 @@ System Dependencies:
 
 | No. | FR4 |
 | --- | --- |
-| Statement | A paper's attribute shall consist of an identifier and a value (i.e. author, "Corrina"). |
+| Statement | A paper's attribute shall consist of an identifier and a value (i.e. author, "Corrinna"). |
 | Source | The development team. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -300,7 +300,7 @@ System Dependencies:
 
 | No. | DR2 |
 | --- | --- |
-| Statement | The system shall store the inputted LaTex papers in a folder called "Paper". |
+| Statement | The system shall store the inputted LaTex papers in a folder called "Papers". |
 | Source | The customer. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -310,7 +310,7 @@ System Dependencies:
 
 | No. | DR3 |
 | --- | --- |
-| Statement | The system shall store the reduced LaTex papers in a folder called "Graph". |
+| Statement | The system shall store the reduced LaTex papers in a folder called "Graphs". |
 | Source | The customer. |
 | Dependency | None. |
 | Conflicts | None. |
@@ -343,16 +343,6 @@ System Dependencies:
 #### 3.8 Security Requirements
 
 | No. | SR1 |
-| --- | --- |
-| Statement | The server shall sanitize user input. |
-| Source | Development team. |
-| Dependency | None. |
-| Conflicts | None. |
-| Supporting Material | None. |
-| Evaluation Method | Input a query and ensure malicious strings are not executed on the server. |
-| Revision History | Created: v2.0. |
-
-| No. | SR2 |
 | --- | --- |
 | Statement | The JavaScript files shall not contain sensitive information. |
 | Source | Development team. |
