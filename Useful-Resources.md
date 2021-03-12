@@ -10,5 +10,6 @@
 * [Python 3.9.2 Docs](https://docs.python.org/3/index.html)
 ## Flask
 * [Official Flask Docs](https://flask.palletsprojects.com/en/1.1.x/)
+* [Jinja Template System](https://jinja.palletsprojects.com/en/2.11.x/templates/)
 ## Other
 * [CodePen - Small Web-based projects along with a web and code viewer](https://codepen.io/)
