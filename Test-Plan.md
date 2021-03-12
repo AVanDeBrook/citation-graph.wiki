@@ -58,15 +58,23 @@ The execution plan will detail the test cases to be executed. The Execution plan
 | LaTex/BibTex Parser | 3 | Input invalid file | Input file that is not .tex or .bib (like .txt or .pdf) | Error notification appears |
 | Doxygen GUI | 4 | View paper titles graphed | Input .tex and .bib files | Nodes are paper names |
 | Doxygen GUI | 5 | View references graphed | Input .tex and .bib files | Connections references between papers |
-| Doxygen GUI | 6 | View paper attributes | Input .tex and .bib files | GUI shows identifier and value (ie. author, Corrina) |
+| Doxygen GUI | 6 | View paper attributes | Input .tex and .bib files | GUI shows identifier and value (i.e. author, Corrinna) |
 | Forms GUI | 7 | Add paper attribute | Type paper attribute into UI | Change reflects in UI |
 | Forms GUI | 8 | Modify paper attribute | Type paper attribute into UI | Change reflects in UI |
 | Forms GUI | 9 | Update reference | Change which paper a paper references | Change reflects in UI |
 | Doxygen GUI | 10 | Update paper title | Change paper title attribute | Change reflects in graph UI |
-| Forms GUI | 11 | Enter special character unicode character | Type special character inot UI | Error notification appears |
+| Forms GUI | 11 | Enter special character unicode character | Type special character into UI | Error notification appears |
 | Server side | 12 | Open app in the browser | Open app in the browser | App opens in the browser |
 | All | 13 | Open app on Linux | Open app on Linux | App opens |
 | All | 14 | Open app on Windows | Open app on Windows | App opens |
+| Server side | 15 | Server sanitizes user inputs | Send valid user input to the server | Respond with appropriate page, i.e. 404/app page |
+| Server side | 16 | Server sanitizes user inputs | Send invalid user input to the server | Respond with appropriate page, i.e. 404/app page |
+| LaTeX/BibTeX Parser | 17 | Parser maintains an 'all.bib' header file | Check for the existence of an all.bib file | No response, normal system functions |
+| Server side | 18 | Server saves and maintains a list of LaTeX papers provided by the user(s) in a folder called 'Papers' | User inputs a paper | Stored in "Papers" folder |
+| Server side | 19 | Server saves reduced LaTeX papers in a folder called 'Graphs' | User inputs a _reduced_ paper | Server stores the reduced papers in the 'Graph' folder |
+| Writer | 20 | System creates mock-C-files from LaTeX files for Doxygen to interpret | Input LaTeX files to Writer | Valid C files are generated for Doxygen to interpret |
+| Server side | 21 | JavaScript files are not vulnerable to XSS attacks | Input scripts in the search functions | Arbitrary JavaScript code cannot be executed |
+| Server side | 22 | Server informs users when it is down | Try to connect to the server while it is not running | Server responds with an error page with a status code |
 
 ### 5. Traceability Matrix & Defect Tracking
 #### 5.1 Traceability Matrix
@@ -87,12 +95,20 @@ The execution plan will detail the test cases to be executed. The Execution plan
 | IR7 | 3 |
 | PER1 | 12 |
 | PER2 | 13, 14 |
+| UHR1 | 15, 16 |
+| DR1 | 17 |
+| DR2 | 18 |
+| DR3 | 19 |
+| DR4 | 20 |
+| SR1 | 21 |
+| QA1 | 22 |
 
 ### 6. Environment
-The System Testing Environment will be used for System Testing.
+The testing environment consists of GUI testing and system testing via built-in unit and system testing frameworks provided with the Flask micro-service back-end. 
 
 ### 7. Assumptions
-Define test plan assumptions.
+* Unit and system tests are run through flask, in debugging mode
+* Tests on the front-end are performed through visual analysis
 
 ### 8. Risks and Contingencies
-Define risks and contingencies.
+This test plan is contingent on HTML5, CSS, JavaScript, and Python languages and the standards associated with them not changing. 
