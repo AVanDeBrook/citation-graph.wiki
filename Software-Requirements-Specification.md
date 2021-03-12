@@ -345,13 +345,13 @@ System Dependencies:
 
 | No. | SR1 |
 | --- | --- |
-| Statement | The JavaScript files shall not contain sensitive information. |
+| Statement | The JavaScript files shall not be vulnerable to XSS attacks. |
 | Source | Development team. |
 | Dependency | None. |
 | Conflicts | None. |
 | Supporting Material | None. |
-| Evaluation Method | Viewing the program from the user perspective, ensure there is no sensitive information displayed. |
-| Revision History | Created: v2.0. |
+| Evaluation Method | Input scripts into forms that will be handled to the back-end, to see if the back-end will process it as JavaScript. |
+| Revision History | Created: v2.0., edited v3.0. |
 
 #### 3.9 Quality Assurance Requirements
 
