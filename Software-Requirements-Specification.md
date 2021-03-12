@@ -11,6 +11,7 @@
 |    :----:   |    :----:   |
 | 1.0      | 2.11.2021      |
 | 2.0      | 3.04.2021      |
+| 3.0      | 3.11.2021      |
 
 ## Table of Contents
 * [**Introduction**](#section-1-introduction)
