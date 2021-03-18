@@ -11,7 +11,7 @@
 
 ### 3/16/2021
 * Finished moving the BibTex parser to the cwriter class. A success!
-   * required renaming bibtex-paser and latex-parser to remove the hyphens, hypens are no good when you're attempting to import them
+   * Required renaming bibtex-paser and latex-parser to remove the hyphens, hypens are no good when you're attempting to import them
    * Still have to use LaTex parser in the writer class, need to look into how it works more
 
 ### 3/11/2021
