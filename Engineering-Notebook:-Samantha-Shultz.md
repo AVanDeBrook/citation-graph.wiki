@@ -103,4 +103,9 @@
   * https://fonts.google.com/ (for font search)
 * Test Plan V1 due today
   
+### 3/18/2021
+* SDS V2 due today
+  * Made minor changes
+* Pushed some code at the beginning of the week for Luis to look over
+  * He is going to look at it and add to it
   
