@@ -8,6 +8,9 @@
   * Database will be useful for ensuring we're not having the parsers do extra work when they don't need to, improves efficiency and performance
   * Database is really easy to implement and integrate with flask, but need info on which to use because the syntax and initialization processes for all of them are different
 
+### 3/12
+* Started refactoring server and setting up Jinja templates for form pages (input paper, paper info like references, authors, publication date, etc.)
+
 ### 3/11
 * Refactor endpoint function to use [`@after_this_request`](https://flask.palletsprojects.com/en/1.1.x/api/#flask.after_this_request) function to (hopefully) make the responses faster or at the very least easier to read
 * Searched for fonts and messed around with linking external fonts in HTML documents as well as scripts
