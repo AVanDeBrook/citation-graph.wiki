@@ -58,7 +58,7 @@ The execution plan will detail the test cases to be executed. The Execution plan
 | LaTex/BibTex Parser | 3 | Input invalid file | Input file that is not .tex or .bib (like .txt or .pdf) | Error notification appears |
 | Doxygen GUI | 4 | View paper titles graphed | Input .tex and .bib files | Nodes are paper names |
 | Doxygen GUI | 5 | View references graphed | Input .tex and .bib files | Connections references between papers |
-| Doxygen GUI | 6 | View paper attributes | Input .tex and .bib files | GUI shows identifier and value (i.e. author, Corrinna) |
+| Doxygen GUI | 6 | View paper attributes | Input .tex and .bib files | GUI shows identifier and value (i.e. author, Corrina) |
 | Forms GUI | 7 | Add paper attribute | Type paper attribute into UI | Change reflects in UI |
 | Forms GUI | 8 | Modify paper attribute | Type paper attribute into UI | Change reflects in UI |
 | Forms GUI | 9 | Update reference | Change which paper a paper references | Change reflects in UI |
