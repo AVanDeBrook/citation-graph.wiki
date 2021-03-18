@@ -1,5 +1,13 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 3/18
+* Fixed an issue in the Latex parser where it wasn't saving all citations
+* Refactored server to make static resources easier to use (all contained in the `static` folder now, use something like `{{ url_for('static', filename='<file_or_path>') }}` in templates to link the pages together easily
+* Set up blueprint to use for the request and response form pages
+* Any more progress for the server is at a roadblock until the parser(s), webpages, and (possibly) database are complete or closer to a point where they can be tested with other modules
+  * Database will be useful for ensuring we're not having the parsers do extra work when they don't need to, improves efficiency and performance
+  * Database is really easy to implement and integrate with flask, but need info on which to use because the syntax and initialization processes for all of them are different
+
 ### 3/11
 * Refactor endpoint function to use [`@after_this_request`](https://flask.palletsprojects.com/en/1.1.x/api/#flask.after_this_request) function to (hopefully) make the responses faster or at the very least easier to read
 * Searched for fonts and messed around with linking external fonts in HTML documents as well as scripts
