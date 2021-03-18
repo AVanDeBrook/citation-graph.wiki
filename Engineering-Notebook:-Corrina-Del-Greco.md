@@ -1,5 +1,19 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 3/17/2021
+* Made minor adjustements to latexparser
+   * If something isn't found, set it to UNAVAILABLE like how bibtexparser does
+      * Exception for this^ is the citation list, which should be left empty. We don't want the cwriter to write method calls to UNAVAILABLE(); if there are no citations
+* Now can use latexparser in cwriter class 
+   * Currently, the writing happens by looping through the bibtex entries and adding in latex info in that loop. I need to add a condition that it only writes the latex info if the latex filename matches the current bibtex entry id. Without that, it writes the one latex file's info over and over.
+   * Once that^ is done, the c file will have one function for each of the million paper names in the all.bib but only one of those functions will be fully filled out using a .tex file. I need to make the latexparser and cwriter handle many .tex files at once. I'm considering taking a list of inputs.
+   * I'm not just doing these things yet because I want to talk to the group first. Gotta consider how we plan to store/rewrite our data. Gotta see what Sultan came up with for the database.
+
+### 3/16/2021
+* Finished moving the BibTex parser to the cwriter class. A success!
+   * required renaming bibtex-paser and latex-parser to remove the hyphens, hypens are no good when you're attempting to import them
+   * Still have to use LaTex parser in the writer class, need to look into how it works more
+
 ### 3/11/2021
 * Work on BibTex parser
    * Handled 8 more attributes
