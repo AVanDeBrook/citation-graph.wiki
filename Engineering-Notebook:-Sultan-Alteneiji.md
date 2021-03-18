@@ -60,4 +60,12 @@
 * Work on the Test Plan V1
   * We need to get the requirements done.
   * The due date for the Test Plan V1 11th Thursday.
+### 3/11/2021
+* Start working on the SQL diagram. 
+  * By doing this diagram we can then connect to the server.
+  * Also, We can save our information so can access it later.  
+### 3/18/2021
+* Almost done with diagram and waiting for the feedback from my teammates.
+  * Working on the SQL scripts so we can have a database in the server to save our information. 
+  * Then I have to create the Front End. By having this we will be able to get our information whenever we need it.
 
