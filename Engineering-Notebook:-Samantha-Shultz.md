@@ -108,4 +108,6 @@
   * Made minor changes
 * Pushed some code at the beginning of the week for Luis to look over
   * He is going to look at it and add to it
+* Need to finish the input page by this weekend
+  * Need to ensure this gets done on time so we don't halt back-end
   
