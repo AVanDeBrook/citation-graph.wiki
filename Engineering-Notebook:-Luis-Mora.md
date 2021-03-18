@@ -1,7 +1,7 @@
 # Engineering Notebook: Luis Mora
 
 ### 3/17/2021 - 3/18/2021
- * starting to work more to complete the web pages by the weekend at the latest. -- sam is still helping
+ * starting to work more to complete the web pages by the weekend at the latest. -- Sam is still helping
     * aaron has been talking to me about helping as well since his server is pretty complete
     * I think we might have pushed the database back? And Corrina finished the parser code. Later today, we have to review and merge it, as well as update the SDD
     * still havent run into anything suggesting I can change the /param keyword
