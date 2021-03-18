@@ -11,5 +11,6 @@
 ## Flask
 * [Official Flask Docs](https://flask.palletsprojects.com/en/1.1.x/)
 * [Jinja Template System](https://jinja.palletsprojects.com/en/2.11.x/templates/)
+* [MySQL Flask Extension Support](https://flask-mysql.readthedocs.io/en/stable/)
 ## Other
 * [CodePen - Small Web-based projects along with a web and code viewer](https://codepen.io/)
