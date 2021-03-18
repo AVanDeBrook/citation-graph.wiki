@@ -1,5 +1,16 @@
 # Engineering Notebook: Luis Mora
 
+### 3/17/2021 - 3/18/2021
+ * starting to work more to complete the web pages by the weekend at the latest. -- sam is still helping
+    * aaron has been talking to me about helping as well since his server is pretty complete
+    * I think we might have pushed the database back? And Corrina finished the parser code. Later today, we have to review and merge it, as well as update the SDD
+
+### 3/12/2021 - 3/16/2021
+ * my birthday weekend and study day - didn't do much
+
+### 3/11/2021
+ * worked on test plan with the group and updated it
+
 ### 3/10/2021
   * talked with Sam about adding a background to the home page -- worked on trying to get that working
   * showed the team the home page which is coming together nicely and the skeleton for the other pages
