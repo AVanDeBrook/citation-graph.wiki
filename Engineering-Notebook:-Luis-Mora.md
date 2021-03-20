@@ -1,5 +1,8 @@
 # Engineering Notebook: Luis Mora
 
+### 3/19/2021
+ * To make up for my lack of work the past week, I worked 12 hours today. I got the webpages to a point where I could hand it off to Aaron for help with the server side scripting. I believe Sam will review and edit this code before Aaron touches it. I spent the rest of my time on [this site](https://tutorialehtml.com/en/html-tutorial-complete-html-guide/) learning HTML. I spent time also seeing how CSS can be used best by giving id's to sections in the html. This allows maximum personalization per container of data. I mainly messed around with forms, sections (divs), and tables. I also learned about mailto: functionality. 
+
 ### 3/17/2021 - 3/18/2021
  * starting to work more to complete the web pages by the weekend at the latest. -- Sam is still helping
     * aaron has been talking to me about helping as well since his server is pretty complete
