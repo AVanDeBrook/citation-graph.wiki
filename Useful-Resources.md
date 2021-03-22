@@ -1,3 +1,5 @@
+## Parser Docs
+* [BibTeX Parser](https://bibtexparser.readthedocs.io/en/master/)
 ## HTML
 * [MDN HTML Documentation/Tutorials](https://developer.mozilla.org/en-US/docs/Web/HTML)
 * [W3 Schools](https://www.w3schools.com/html/default.asp)
