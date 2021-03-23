@@ -1,5 +1,14 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 3/22
+* Integrated web pages (from Luis and Sam) into the server
+* Set up endpoints to handle new papers and searches from users
+  * Wrote a template to return with paper/bib data once the server processes the data
+  * New paper endpoint handles POST requests from the browser, saves the files entered, processes them, and returns the data back to the user in a readable/edittable format
+* Last steps: integrate doxygen, add a way to access doxygen web pages, integrate database (might be pushed off to next sprint), add search functionality
+* Also, ran into a weird bug in the bibtex parser when testing the forms; when the bibtexparser library was parsing the document it ran into errors because it could not decode the byte `0x92` in utf-8. This is a 'smart quote' from windows, which doesn't exist in utf-8
+  * Solved by switching the encoding/decoding scheme from `utf-8` to `cp1252` (in retrospect, using `dos2unix` might have worked too, but using a different encoding scheme is probably a better idea)
+
 ### 3/18
 * Fixed an issue in the Latex parser where it wasn't saving all citations
 * Refactored server to make static resources easier to use (all contained in the `static` folder now, use something like `{{ url_for('static', filename='<file_or_path>') }}` in templates to link the pages together easily
