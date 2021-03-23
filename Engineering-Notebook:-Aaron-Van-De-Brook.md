@@ -1,5 +1,9 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 3/23
+* Set up server to convert papers into C, and run doxygen on them
+* Current problem: when reading the doxygen files I get the error `codec cant decode byte 0x89 in position 0: invalid start byte`
+
 ### 3/22
 * Integrated web pages (from Luis and Sam) into the server
 * Set up endpoints to handle new papers and searches from users
