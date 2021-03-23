@@ -68,4 +68,10 @@
 * Almost done with diagram and waiting for the feedback from my teammates.
   * Working on the SQL scripts so we can have a database in the server to save our information. 
   * Then I have to create the Front End. By having this we will be able to get our information whenever we need it.
+### 3/23/2021
+* Done with Script file for the Database.
+  * Now we have a script that will allow us to save our information.
+  * We need to clear some stuff unneeded from the Script.
+* Prepare for the Sprint 2 Demo.
+  * The Due date for the Demo will be on Thursday 3/25/2021. 
 
