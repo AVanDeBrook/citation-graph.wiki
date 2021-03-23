@@ -72,6 +72,6 @@
 * Done with Script file for the Database.
   * Now we have a script that will allow us to save our information.
   * We need to clear some stuff unneeded from the Script.
-* Prepare for the Sprint 2 Demo.
+* Preparing for the Sprint 2 Demo.
   * The Due date for the Demo will be on Thursday 3/25/2021. 
 
