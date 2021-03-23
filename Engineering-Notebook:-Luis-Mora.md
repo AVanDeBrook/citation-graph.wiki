@@ -1,5 +1,8 @@
 # Engineering Notebook: Luis Mora
 
+### 3/20/2021 -3/23/2021
+ * Been working with Aaron and Sam to build webpages. Very difficult making sure everyone is seeing the same results
+
 ### 3/19/2021
  * To make up for my lack of work the past week, I worked 12 hours today. I got the webpages to a point where I could hand it off to Aaron for help with the server side scripting. I believe Sam will review and edit this code before Aaron touches it. I spent the rest of my time on [this site](https://tutorialehtml.com/en/html-tutorial-complete-html-guide/) learning HTML. I spent time also seeing how CSS can be used best by giving id's to sections in the html. This allows maximum personalization per container of data. I mainly messed around with forms, sections (divs), and tables. I also learned about mailto: functionality. 
   * Because I was learning HTML as I was using it, I added a lot of personality in the web pages such as an inside joke where "I am not a programmer" and spongebob .gifs
