@@ -110,4 +110,11 @@
   * He is going to look at it and add to it
 * Need to finish the input page by this weekend
   * Need to ensure this gets done on time so we don't halt back-end
-  
+
+### 3/23/2021
+* Designed Pages
+  * About Page done
+  * Contact Page done
+  * Just need to add styling to Input Papers and Look Up Papers pages
+* Sprint Demo on Thursday
+  * Need to create demo and slides
