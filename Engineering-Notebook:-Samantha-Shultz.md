@@ -118,3 +118,14 @@
   * Just need to add styling to Input Papers and Look Up Papers pages
 * Sprint Demo on Thursday
   * Need to create demo and slides
+
+### 3/25/2021
+* Preliminary design complete for every page on website
+  * Worked with Aaron to ensure our branches worked together with no conflicts
+  * Worked closely with Luis this sprint to design the website
+  * Next sprint can make better designs, and coding conventions
+* Met with team to complete Sprint Demo
+  * Ensured all documents were up to date
+  * Created presentation 
+* Need to discuss with team tasks for Sprint 3
+  * Need to clean up backlog and create more tasks
