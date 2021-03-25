@@ -1,5 +1,37 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 3/25/2021
+* Created sprint 2 demo presentation slides
+* Met with team to go over presentation
+
+### 3/24/2021
+* Checkout out bug Luis found
+   * He said the parsers failed to get the citations written to the c file.
+      * I explained that the latex files that don't follow the naming convention LastnameYear won't work because the name won't match with the all.bib
+         * From chat: ""
+   * He said it still doesn't work
+      * Turns out he was using a paper called liuLi2008.tex, and the all.bib entry for that paper was LiuLi2008. The capitalization is off.
+         * Decided to make a fix to the code to ignore capitalization. Going to make a PR for that.
+* Reviewed and approved PRs
+
+### 3/23/2021
+* Reviewed and approved PRs
+
+### 3/?/2021
+* Continued work on the SQL
+   * Decided that the list of citaitons for a paper could not be held in a column but needed its own table. The paper id (ie. Liu2008) is used to connect the entries.
+   * Decided not to delete Sultan's excess columns in case they come in useful later. Commented them out for now.
+
+### 3/?/2021
+* Started revision on the SQL script
+   * Created tables that have a column for every paper attribute that we get from the bibtex and latex parsers.
+   * Needs revision on the data types.
+   * Sultan's tables were helpful to see syntax/data types.
+
+### 3/21/2021
+* Received SQL schema script from Sultan
+   * Took a quick look; like Sultan already acknowledged it has a _lot_ more than what we need that will need to be taken out, including some complicated looking stuff that I assume Sultan got from examples he found online
+
 ### 3/18/2021
 * Finished merging parsers story card
    * Found out the latexparser didn't work on all example tex files given, Aaron fixed it, I gotta test it more
