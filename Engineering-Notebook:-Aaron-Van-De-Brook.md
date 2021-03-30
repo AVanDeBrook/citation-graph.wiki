@@ -1,5 +1,17 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 3/29
+* Added manifest and setup files so that the project is easier to setup/install and run
+* Setup so that running `pip install -e .` automatically installs all project dependencies (note: these files need to be updated to reflect any new dependencies added as the project grows)
+* `pip list | grep -i citation-graph` (Linux) and `pip list | find "citation-graph"` (Windows, I think; I haven't tested it)
+* Updated readme to reflect changes and to better explain how to set up the project, dependencies, and how to run
+* PLEASE REVIEW MY PULL REQUEST, IT'S BEEN THERE SINCE THURSDAY
+
+### 3/25
+* Made some small changes (line breaks between input fields) to the input screen to make it more readable
+* Removed plaintext server secret key from initialization file and moved all user configurable fields into a `config.py` file which is ignored by git
+* **Demo**
+
 ### 3/23
 * Set up server to convert papers into C, and run doxygen on them
 * Current problem: when reading the doxygen files I get the error `codec cant decode byte 0x89 in position 0: invalid start byte`
