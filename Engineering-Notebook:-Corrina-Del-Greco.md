@@ -6,6 +6,15 @@
    * Used Aaron's new instructions to install dependencies
    * Made small edits to README.md, like the grep command is UNIX only
    * Made small edits to run.bat, .bat files do not use # as a comment so it was printing an error, use @REM instead
+* How I have to run the app:
+   * From the citation-graph repo, run ./run.bat
+   * Open http://172.0.0.1.5000 in a browser
+      * (known issue) make sure the repo is in a directory without spaces (ie. C:/Users/Corrina Del Greco/citation-graph is no good, move it to C:/citaiton-graph)
+      * If you get an exception related to FLASK_APP, I had to run the following in a PowerShell:
+      ```
+      set FLASK_APP=server.py
+      $env:FLASK_APP = "server.py"
+      ```
 * Continued work on database/writing, will rewrite this in a bit
 
 ### 3/25/2021
