@@ -1,5 +1,10 @@
 # Engineering Notebook: Luis Mora
 
+### 3/24/2021 - 4/1/2021
+ * Been helping Aaron with scripting/server stuff
+ * been helping sam with design
+ * trying to see if corrina needs my help with database stuff
+
 ### 3/20/2021 -3/23/2021
  * Been working with Aaron and Sam to build webpages. Very difficult making sure everyone is seeing the same results
 
