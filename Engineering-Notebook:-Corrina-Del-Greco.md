@@ -1,5 +1,13 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 4/1/2021
+* Reviewed Aaron's PR that's been around since Thursday SORRY AARON
+   * Pulled it into my branch
+   * Used Aaron's new instructions to install dependencies
+   * Made small edits to README.md, like the grep command is UNIX only
+   * Made small edits to run.bat, .bat files do not use # as a comment so it was printing an error, use @REM instead
+* Continued work on database/writing, will rewrite this in a bit
+
 ### 3/25/2021
 * Created sprint 2 demo presentation slides
 * Met with team to go over presentation
