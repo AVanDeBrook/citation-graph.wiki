@@ -10,6 +10,7 @@
    * Using examples from online, I have all the building blocks. Next I need to run and test each one to work out kinks like:
       * Do they need moved inside of create_app?
       * Did I assume correctly what type each query will return?
+   * So far, I've run the initialization of the db and resolved errors that appeared there.
 
 ### 3/25/2021
 * Created sprint 2 demo presentation slides
