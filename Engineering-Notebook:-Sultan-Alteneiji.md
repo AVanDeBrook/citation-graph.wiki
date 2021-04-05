@@ -74,4 +74,10 @@
   * We need to clear some stuff unneeded from the Script.
 * Preparing for the Sprint 2 Demo.
   * The Due date for the Demo will be on Thursday 3/25/2021. 
+### 3/25/2021
+* Sprint Demo Day.
+### 3/30/2021
+* Kickoff Day. 
+  * Start Working on the Database.
+
 
