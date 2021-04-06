@@ -129,3 +129,8 @@
   * Created presentation 
 * Need to discuss with team tasks for Sprint 3
   * Need to clean up backlog and create more tasks
+
+### 4/06/2021
+* Worked on assigning tasks to group
+  * Now the real kick start of the Sprint 3
+* Need to update documentation according to David's notes
