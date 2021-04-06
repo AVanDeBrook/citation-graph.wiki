@@ -1,5 +1,10 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 4/6/2021
+* Got queries to the database working!
+   * Get all papers (select)
+   * Add a paper to the database (insert)
+
 ### 4/1/2021
 * Reviewed Aaron's PR that's been around since Thursday SORRY AARON
    * Used Aaron's new instructions to install dependencies
@@ -7,10 +12,11 @@
       * Made small edits to README.md, like the grep command is UNIX only
       * Made small edits to run.bat, .bat files do not use # as a comment so it was printing an error, use @REM instead
 * Continued work on database/writing
+   * So far, I've run the initialization of the db and resolved errors that appeared there.
+      * Database exists with good schema!
    * Using examples from online, I have all the building blocks. Next I need to run and test each one to work out kinks like:
       * Do they need moved inside of create_app?
       * Did I assume correctly what type each query will return?
-   * So far, I've run the initialization of the db and resolved errors that appeared there.
 
 ### 3/25/2021
 * Created sprint 2 demo presentation slides
