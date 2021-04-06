@@ -134,3 +134,5 @@
 * Worked on assigning tasks to group
   * Now the real kick start of the Sprint 3
 * Need to update documentation according to David's notes
+* Going to work with Aaron on integrating the Database/Server with the front-end
+* Going to work with Luis on further implementing the design 
