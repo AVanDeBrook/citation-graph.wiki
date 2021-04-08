@@ -136,3 +136,8 @@
 * Need to update documentation according to David's notes
 * Going to work with Aaron on integrating the Database/Server with the front-end
 * Going to work with Luis on further implementing the design 
+
+### 4/08/2021
+* Working with Aaron on integrating database/server with front-end
+* Starting to develop some new design ideas
+* Cleaning up documentation
