@@ -84,6 +84,7 @@
   * Take a look at what we can add more.
   * Taking some notes so we can discuss it later.
 ### 4/8/2021
-* 
- 
+* The final submission for SRS and SDD on 13th April.
+   * Making sure that we get everything done before time.
+
 
