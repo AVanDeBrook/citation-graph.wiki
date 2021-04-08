@@ -3,8 +3,9 @@
 ### 4/8/2021
 * Working on modifying values on the database (SQL UPDATE)
 * Need to hook up the db functionality to the real front-end pages
-   * Right now it _is_ going through the server, but just so that I could test it and make sure the db was working, you go to /exAddPaper (or /exGetPapers or /exDatabaseUsage) and that's what runs the database queries
-      * Note that all of my example pages just render the homepage html, then the query runs on the background and prints to the console. Aka, if you want to see if it's working, don't look at the browser, look at the console.
+   * Right now it _is_ going through the server, but to example pages instead of the real ones (so I could test easier)
+   * Go to /exAddPaper (or /exGetPapers or /exDatabaseUsage) and that's what runs the database queries
+      * Note that all of my example pages just render the homepage html, then the query runs on the background and prints to the console. Aka, if you want to see if it's working, don't look at the browser, look at the console
 
 ### 4/6/2021
 * Got queries to the database working!
@@ -18,7 +19,7 @@
       * Made small edits to README.md, like the grep command is UNIX only
       * Made small edits to run.bat, .bat files do not use # as a comment so it was printing an error, use @REM instead
 * Continued work on database/writing
-   * So far, I've run the initialization of the db and resolved errors that appeared there.
+   * So far, I've run the initialization of the db and resolved errors that appeared there
       * Database exists with good schema!
    * Using examples from online, I have all the building blocks. Next I need to run and test each one to work out kinks like:
       * Do they need moved inside of create_app?
@@ -30,7 +31,7 @@
 
 ### 3/24/2021
 * Checkout out bug Luis found
-   * He said the parsers failed to get the citations written to the c file.
+   * He said the parsers failed to get the citations written to the c file
       * I explained that the latex files that don't follow the naming convention LastnameYear won't work because the name won't match with the all.bib
          * From chat: ""
    * He said it still doesn't work
