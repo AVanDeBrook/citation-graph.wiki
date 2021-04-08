@@ -1,9 +1,15 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 4/8/2021
+* Working on modifying values on the database (SQL UPDATE)
+* Need to hook up the db functionality to the real front-end pages
+   * Right now it _is_ going through the server, but just so that I could test it and make sure the db was working, you go to /exAddPaper (or /exGetPapers or /exDatabaseUsage) and that's what runs the database queries
+      * Note that all of my example pages just render the homepage html, then the query runs on the background and prints to the console. Aka, if you want to see if it's working, don't look at the browser, look at the console.
+
 ### 4/6/2021
 * Got queries to the database working!
-   * Get all papers (select)
-   * Add a paper to the database (insert)
+   * Get all papers (SQL SELECT)
+   * Add a paper to the database (SQL INSERT)
 
 ### 4/1/2021
 * Reviewed Aaron's PR that's been around since Thursday SORRY AARON
