@@ -79,5 +79,11 @@
 ### 3/30/2021
 * Kickoff Day. 
   * Start Working on the Database.
-
+### 4/6/2021
+* Checking the documentation SRS and SDD and what else we can do.
+  * Take a look at what we can add more.
+  * Taking some notes so we can discuss it later.
+### 4/8/2021
+* 
+ 
 
