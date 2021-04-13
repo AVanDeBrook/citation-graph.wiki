@@ -1,5 +1,10 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 4/13
+* Looking at Corrina's pull request
+* Tried to get some work done search function and database integration
+
+
 ### 3/29
 * Added manifest and setup files so that the project is easier to setup/install and run
 * Setup so that running `pip install -e .` automatically installs all project dependencies (note: these files need to be updated to reflect any new dependencies added as the project grows)
