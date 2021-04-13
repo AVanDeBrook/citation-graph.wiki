@@ -2,29 +2,28 @@
 
 ### 4/13/2021
 * Made PR for database
-   * Removed examples that were untested, with the exception of the SQL queries at the top
-      * Commented after each SQL query to note whether it was working or untested
-   * Added comments to explain to whoever looks at it next
+   * Removed examples that were untested, with the exception of the SQL queries at the top (commented to note which ones are tested)
    * Commented out DROP TABLE IF EXISTS line from schema file so that the db is not emptied every time you run the app
-      * left a note comment to tell whoever looks at it to uncomment the line if they want to empty the db
+   * Added comments for whoever looks at it next, mentioned below in "next steps"
    * Usage
       * Go to http://127.0.0.1:5000/exampleAddPaper - adds A paper to the db
       * Go to http://127.0.0.1:5000/exampleGetPapers - gets ALL papers in the db and prints them to the console
-      * Look at the console and see that the paper in exampleAddPaper() was in fact added to the db
-      * Go to http://127.0.0.1:5000/exampleDatabaseUsage  - gets ONE paper from the db by it's id
-      * Look at the console and see that one paper was retrieved from the db and the code could access an attribute from it (see line 117)
+         * Look at the console and see that the paper in exampleAddPaper() was in fact added to the db
+      * Go to http://127.0.0.1:5000/exampleGetPaperById - gets ONE paper from the db by it's id
+         * Look at the console and see that one paper was retrieved from the db and the code could access an attribute from it (see line 121)
+      * Go to http://127.0.0.1:5000/exampleUpdateAttribute - updates attribute abstract, just as an example
+         * Go to /exampleGetPapers again to see the change
 * Next steps
    * You pretty much only need to look at my @approute methods in the server.py file.
-   * _Front-end to database integration:_ I left comments for how to change the method so that it pulls data from the front-end instead of using hardcoded data.
-   * _Database to front-end integration:_ I left a comment (line 101) for how to send the data to the front-end.
-   * _Rendering pages other than index.html:_ I left comments for that, it's just a placeholder
-   * _Using existing pages instead of /exampleXXX:_ Take what I do inside the examples and move it into whatever @approute methods handle existing pages.
+   * Integration
+      * _I want the front-end to send stuff to the db:_ I left comments for how to change the method so that it pulls data from the front-end instead of using hardcoded data.
+      * _I want the db to send stuff to the front-end:_ See comment on line 106
+      * _I want to rendering pages other than index.html:_ I left comments for that, index was just used as a placeholder
+      * _I want to use existing pages instead of /exampleXXX:_ Take what I do inside the examples and move it into whatever @approute methods handle existing pages.
    * Other helpful things
       * In my code, there are two ways to run a query:
-         * By calling my helper method query_db
-            * like on line 99 in exampleGetPapers() or line 112 in exampleDatabaseUsage()
-            * easier and shorter
-         * How I did it in exampleAddPaper()
+         * By calling helper method query_db, which returns a result (like when you SELECT from paper table)
+         * By calling helper method execute_db, which does not return a result but does check to see if your change to the db failed (like when you UPDATE or INSERT into the database)
       * I left a bunch of other SQL queries at the top of the server.py file that might come in handy. there are comments on each one of whether I know for sure that the syntax is right.
       * I'm happy to help, just ask
 
