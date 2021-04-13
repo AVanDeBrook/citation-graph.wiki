@@ -1,5 +1,8 @@
 # Engineering Notebook: Luis Mora
 
+### 4/8/2021 - 4/13/2021
+ * trying to integrate the database to the front end.
+
 ### 3/24/2021 - 4/1/2021
  * Been helping Aaron with scripting/server stuff
  * been helping sam with design
