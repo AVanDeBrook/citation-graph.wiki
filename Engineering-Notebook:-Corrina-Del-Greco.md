@@ -26,7 +26,7 @@
             * easier and shorter
          * How I did it in exampleAddPaper()
       * I left a bunch of other SQL queries at the top of the server.py file that might come in handy. there are comments on each one of whether I know for sure that the syntax is right.
-      * I did not finish an example of updating the database, but it should be a combination of getting a value from the front end (like on line 84 or 110) and running an update query (query can be found on line 21, running it can be found on line 112 but without the one=True part)
+      * I did not finish an example of updating a paper in the database, but it should be a combination of getting a value from the front end (like on line 110) and running an update query (like on line 112 but without the one=True part and replacing the query with the one found on line 21)
       * I'm happy to help, just ask
 
 ### 4/8/2021
