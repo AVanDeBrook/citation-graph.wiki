@@ -12,7 +12,7 @@
       * Go to http://127.0.0.1:5000/exampleGetPapers - gets ALL papers in the db and prints them to the console
       * Look at the console and see that the paper in exampleAddPaper() was in fact added to the db
       * Go to http://127.0.0.1:5000/exampleDatabaseUsage  - gets ONE paper from the db by it's id
-      * Look at the console and see that one paper was retrieved from the db and the code could access an attribute from it
+      * Look at the console and see that one paper was retrieved from the db and the code could access an attribute from it (see line 117)
 * Next steps
    * You pretty much only need to look at my @approute methods in the server.py file.
    * _Front-end to database integration:_ I left comments for how to change the method so that it pulls data from the front-end instead of using hardcoded data.
