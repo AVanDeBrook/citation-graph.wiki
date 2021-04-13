@@ -18,13 +18,12 @@
    * Integration
       * _I want the front-end to send stuff to the db:_ I left comments for how to change the method so that it pulls data from the front-end instead of using hardcoded data.
       * _I want the db to send stuff to the front-end:_ See comment on line 106
-      * _I want to rendering pages other than index.html:_ I left comments for that, index was just used as a placeholder
-      * _I want to use existing pages instead of /exampleXXX:_ Take what I do inside the examples and move it into whatever @approute methods handle existing pages.
+      * _I want to see something other than index.html:_ I left comments for that, index.html was just used as a placeholder
+      * _I want to use existing pages/links instead of /exampleXXX:_ Take what I do inside an examples and move it into whatever non-example @approute method you think can use that database action.
    * Other helpful things
       * In my code, there are two ways to run a query:
-         * By calling helper method query_db, which returns a result (like when you SELECT from paper table)
-         * By calling helper method execute_db, which does not return a result but does check to see if your change to the db failed (like when you UPDATE or INSERT into the database)
-      * I left a bunch of other SQL queries at the top of the server.py file that might come in handy. there are comments on each one of whether I know for sure that the syntax is right.
+         * By calling helper method query_db, which returns a result (like when you SELECT from the paper table)
+         * By calling helper method execute_db, which does not return a result but does check to see if your change to the db failed (like when you UPDATE or INSERT INTO the database)
       * I'm happy to help, just ask
 
 ### 4/8/2021
