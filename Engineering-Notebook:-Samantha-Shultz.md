@@ -141,3 +141,8 @@
 * Working with Aaron on integrating database/server with front-end
 * Starting to develop some new design ideas
 * Cleaning up documentation
+
+### 4/13/2021
+* Meeting with Aaron on Thursday to complete story card
+* Completed final version of SDD
+* Final version of SRS is complete 
