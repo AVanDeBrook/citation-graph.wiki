@@ -85,6 +85,11 @@
   * Taking some notes so we can discuss it later.
 ### 4/8/2021
 * The final submission date for SRS and SDD on 13th April.
-   * Making sure that we get everything done before time.
+  * Making sure that we get everything done before time.
+### 4/13/2021
+* Last day for the documentation.
+  * Get our SDD and SRS done today.
+* Prepared and get the work done for the Test plan. 
+ 
 
 
