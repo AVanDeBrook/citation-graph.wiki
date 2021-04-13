@@ -1,5 +1,33 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 4/13/2021
+* Made PR for database
+   * Removed examples that were untested, with the exception of the SQL queries at the top
+      * Commented after each SQL query to note whether it was working or untested
+   * Added comments to explain to whoever looks at it next
+   * Commented out DROP TABLE IF EXISTS line from schema file so that the db is not emptied every time you run the app
+      * left a note comment to tell whoever looks at it to uncomment the line if they want to empty the db
+   * Usage
+      * Go to http://127.0.0.1:5000/exampleAddPaper - adds A paper to the db
+      * Go to http://127.0.0.1:5000/exampleGetPapers - gets ALL papers in the db and prints them to the console
+      * Look at the console and see that the paper in exampleAddPaper() was in fact added to the db
+      * Go to http://127.0.0.1:5000/exampleDatabaseUsage  - gets ONE paper from the db by it's id
+      * Look at the console and see that one paper was retrieved from the db and the code could access an attribute from it
+* Next steps
+   * You pretty much only need to look at my @approute methods in the server.py file.
+   * _Front-end to database integration:_ I left comments for how to change the method so that it pulls data from the front-end instead of using hardcoded data.
+   * _Database to front-end integration:_ I left a comment (line 101) for how to send the data to the front-end.
+   * _Rendering pages other than index.html:_ I left comments for that, it's just a placeholder
+   * _Using existing pages instead of /exampleXXX:_ Take what I do inside the examples and move it into whatever @approute methods handle existing pages.
+   * Other helpful things
+      * In my code, there are two ways to run a query:
+         * By calling my helper method query_db
+            * like on line 99 in exampleGetPapers() or line 112 in exampleDatabaseUsage()
+            * easier and shorter
+         * How I did it in exampleAddPaper()
+      * I left a bunch of other SQL queries at the top of the server.py file that might come in handy. there are comments on each one of whether I know for sure that the syntax is right.
+      * I'm happy to help, just ask
+
 ### 4/8/2021
 * Working on modifying values on the database (SQL UPDATE)
 * Need to hook up the db functionality to the real front-end pages
