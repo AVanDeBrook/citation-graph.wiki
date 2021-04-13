@@ -60,7 +60,7 @@ This section provides an overview of the Citation Graph project and shows the fr
 
 The system is a web-based tool with which a user can input research papers, view graphs of the citations, and add necessary info. The system will accept research papers that contain references in the LaTeX/BibTeX format in order to output a visual dependency graph that shows the dependencies between the paper and its references. An important contribution that this project will give to already developed citation graphs is the allowance for the user to modify and add information about the papers. The diagram below shows interfaces to external systems and a high-level view of the requirements the system will fulfill.  
 
-![Use Case Diagram](https://github.com/AVanDeBrook/citation-graph/blob/main/wiki/UseCaseDiagramV1.png)  
+![Use Case Diagram](https://github.com/AVanDeBrook/citation-graph/blob/main/wiki/UseCaseDiagramV2.PNG)  
 
 The purpose of the project is to create a software tool which can display the dependencies between a paper and its references. The user will be able to view the dependencies between the papers and will be able to add to and modify information about the papers. Every paper added will contribute to the database used for information look-ups.  
 
