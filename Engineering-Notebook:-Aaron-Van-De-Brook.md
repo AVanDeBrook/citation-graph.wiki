@@ -1,5 +1,10 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 4/15
+* Added database functionalities into the reference info page
+  * Still need to mess with the parsers to speed up the response times
+* Need to add some kind visual response to the edit page so the user knows they're are editing the page and that it can be edited 
+
 ### 4/13
 * Looking at Corrina's pull request
 * Tried to get some work done search function and database integration
