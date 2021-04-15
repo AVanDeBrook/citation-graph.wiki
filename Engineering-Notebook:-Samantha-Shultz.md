@@ -146,3 +146,12 @@
 * Meeting with Aaron on Thursday to complete story card
 * Completed final version of SDD
 * Final version of SRS is complete 
+
+### 4/15/2021
+* Met with Aaron and completed story card
+  * The front-end now works with the database
+    * Papers that are input are now saved and can be accessed
+* Cleaned up scrum board
+  * Moved tasks around so it is up-to-date
+* Reviewed Corrina's pull-request on the database
+  * She merged to master
