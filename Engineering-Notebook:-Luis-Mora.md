@@ -1,5 +1,8 @@
 # Engineering Notebook: Luis Mora
 
+### 4/15/2021 - 4/20/2021
+  * been trying to integrate database. also looking how to speed up the server response
+
 ### 4/8/2021 - 4/13/2021
  * trying to integrate the database to the front end.
 
