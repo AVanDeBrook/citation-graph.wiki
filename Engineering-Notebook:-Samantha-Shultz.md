@@ -155,3 +155,11 @@
   * Moved tasks around so it is up-to-date
 * Reviewed Corrina's pull-request on the database
   * She merged to master
+
+### 4/20/2021
+* Edit website design
+  * change look of look up paper page
+  * fix button alignment on input paper page
+  * change look of about apge
+* New dependency graph table look
+  * edit the information tables
