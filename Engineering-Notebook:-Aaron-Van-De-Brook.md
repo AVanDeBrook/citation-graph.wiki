@@ -1,5 +1,12 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 4/20
+* Added button to update paper info in the reference info page
+* Added keys (or tried) to the form tables so that it can be parsed on the back end
+* Problems with key errors, not sure why. I think it's because there are two `form`s on the web page
+  * It is because there are no `input` fields in the form for the server to parse
+  * Need to change some of the html (mess with that tonight)
+
 ### 4/15
 * Added database functionalities into the reference info page
   * Still need to mess with the parsers to speed up the response times
@@ -8,7 +15,6 @@
 ### 4/13
 * Looking at Corrina's pull request
 * Tried to get some work done search function and database integration
-
 
 ### 3/29
 * Added manifest and setup files so that the project is easier to setup/install and run
