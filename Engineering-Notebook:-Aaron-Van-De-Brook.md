@@ -3,9 +3,14 @@
 ### 4/20
 * Added button to update paper info in the reference info page
 * Added keys (or tried) to the form tables so that it can be parsed on the back end
-* Problems with key errors, not sure why. I think it's because there are two `form`s on the web page
+* Problems with key errors, not sure why. I think it's because there are two `form`s on the web page:
   * It is because there are no `input` fields in the form for the server to parse
   * Need to change some of the html (mess with that tonight)
+  * Changed table entries to `textarea`s; also had to give the form an `id` since there is more than one form on the page
+  * New problem: return template rendered with new info; need to change the logic of the `/papers/new` endpoint:
+    * Need to parse information, store in database
+    * Template needs to be changed to populate fields from database entries instead of directly from the parsers
+    * Database schema needs to be changed a bit
 
 ### 4/15
 * Added database functionalities into the reference info page
