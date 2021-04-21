@@ -1,5 +1,8 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 4/21
+* Made a few style changes to make to reference page look a bit better with the text boxes
+
 ### 4/20
 * Added button to update paper info in the reference info page
 * Added keys (or tried) to the form tables so that it can be parsed on the back end
