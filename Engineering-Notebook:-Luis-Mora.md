@@ -1,5 +1,8 @@
 # Engineering Notebook: Luis Mora
 
+### 4/22/2021
+  * worked on IEEE presentation
+
 ### 4/15/2021 - 4/20/2021
   * been trying to integrate database. also looking how to speed up the server response
 
