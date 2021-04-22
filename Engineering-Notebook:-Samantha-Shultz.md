@@ -163,3 +163,9 @@
   * change look of about apge
 * New dependency graph table look
   * edit the information tables
+
+### 4/22/2021
+* Prepping for IEEE meeting
+  * working and completing slides
+  * presentation is tonight
+* Continued work on web page redesign 
