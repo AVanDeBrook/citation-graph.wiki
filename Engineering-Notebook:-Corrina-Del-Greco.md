@@ -2,7 +2,6 @@
 
 ### 4/22/2021
 * Worked with team to create and present IEEE presentation
-   * We spent a lot of time on this
 
 ### 4/13/2021
 * Made PR for database
