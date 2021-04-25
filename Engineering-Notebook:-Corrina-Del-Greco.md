@@ -1,5 +1,9 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 4/22/2021
+* Worked with team to create and present IEEE presentation
+   * We spent a lot of time on this
+
 ### 4/13/2021
 * Made PR for database
    * Removed examples that were untested, with the exception of the SQL queries at the top (commented to note which ones are tested)
