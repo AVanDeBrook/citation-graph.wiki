@@ -10,6 +10,7 @@
 | Version/Author      | Date |
 |    :----:   |    :----:   |
 | 1.0      | 3.11.21      |
+| 2.0      | 4.06.21      |
 
 ### 1. Introduction
 #### 1.1 Purpose
