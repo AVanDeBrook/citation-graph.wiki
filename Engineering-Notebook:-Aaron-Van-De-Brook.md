@@ -1,5 +1,11 @@
 # Engineering Notebook: Aaron Van De Brook
 
+### 4/27
+* Made a PR to merge and merged the edit paper info branch into the main branch.
+
+### 4/25
+* Fixed a bug in the edit page where paper citations were not always showing up.
+
 ### 4/21
 * Made a few style changes to make to reference page look a bit better with the text boxes
 
