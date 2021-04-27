@@ -169,3 +169,15 @@
   * working and completing slides
   * presentation is tonight
 * Continued work on web page redesign 
+
+### 4/27/2021
+* Further worked on developing website design
+  * Redesigned completely some of the pages
+  * Better alignment
+  * Table look could still be improved, potentially if this project is adapted
+    * Room for improvement in all areas of design for future project work
+* Completed demo slides
+  * Presenting today
+* Ensured all documentation was up-to-date with given notes from TA and prof
+  * Also edited slides to Prof comments, most comments were on slides that got deleted from IEEE conference though
+* Now we graduate!
