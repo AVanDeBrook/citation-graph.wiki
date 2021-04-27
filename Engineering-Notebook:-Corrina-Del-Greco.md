@@ -1,5 +1,10 @@
 # Engineering Notebook: Corrina Del Greco
 
+### 4/27/2021
+* Worked with team to modify IEEE presentation for sprint demo
+* Reviewed Aaron's PR
+* Fixed design diagram and updated documents
+
 ### 4/22/2021
 * Worked with team to create and present IEEE presentation
 
